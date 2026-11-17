@@ -1,0 +1,2336 @@
+  "nombre": "ELITE EXANI-II | Filosofía | Banco de repaso 1 (80 reactivos)",
+  "nivel": "Universidad",
+  "institucion": "EXANI II",
+  "version": "1.0",
+  "configuracion": {
+    "duracion_minutos": 120,
+    "contador_permitido": true,
+    "contador_activo_por_defecto": false,
+    "respuestas_ocultas_por_defecto": true,
+    "cerrar_automaticamente": true,
+    "permitir_revision": true,
+    "mostrar_resultados_por_materia": true
+  },
+  "preguntas": [
+    {
+      "id": 1,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué estudia principalmente la filosofía mexicana en los apuntes?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Las preguntas sobre identidad, cultura, historia y realidad de México",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Únicamente las leyes de la física",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Solo las técnicas para producir bienes",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La filosofía mexicana reflexiona críticamente sobre cómo se construyen el ser, la identidad y la experiencia histórica del país; no se reduce a describir costumbres.",
+      "observaciones": "La filosofía mexicana reflexiona críticamente sobre cómo se construyen el ser, la identidad y la experiencia histórica del país; no se reduce a describir costumbres."
+    },
+    {
+      "id": 2,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué obra escribió Samuel Ramos para analizar al mexicano y su cultura?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El hombre unidimensional",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El perfil del hombre y la cultura en México",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La ética protestante y el espíritu del capitalismo",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Samuel Ramos publicó El perfil del hombre y la cultura en México en 1934 y analizó aspectos históricos, culturales y psicológicos de la identidad nacional.",
+      "observaciones": "Samuel Ramos publicó El perfil del hombre y la cultura en México en 1934 y analizó aspectos históricos, culturales y psicológicos de la identidad nacional."
+    },
+    {
+      "id": 3,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿En qué año se publicó por primera vez El perfil del hombre y la cultura en México?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "1950",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "2000",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "1934",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La primera edición de esta obra de Samuel Ramos apareció en 1934; conviene distinguirla de El laberinto de la soledad, que se publicó en 1950.",
+      "observaciones": "La primera edición de esta obra de Samuel Ramos apareció en 1934; conviene distinguirla de El laberinto de la soledad, que se publicó en 1950."
+    },
+    {
+      "id": 4,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "En la interpretación de Samuel Ramos, el sentimiento de inferioridad es principalmente…",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Una autopercepción que influye en conductas culturales",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Una discapacidad biológica demostrada en todos los mexicanos",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Una característica obligatoria de cualquier nación latinoamericana",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Ramos analizó una autopercepción histórica de inferioridad, no una inferioridad real ni un rasgo universal de las personas mexicanas.",
+      "observaciones": "Ramos analizó una autopercepción histórica de inferioridad, no una inferioridad real ni un rasgo universal de las personas mexicanas."
+    },
+    {
+      "id": 5,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una persona desprecia lo producido en su país solo porque cree que todo lo extranjero es mejor. ¿Qué concepto de Ramos ayuda a analizar esta actitud?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Racionalidad moral",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Autodenigración e imitación acrítica",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Dignidad universal",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La autodenigración supone menospreciar lo propio; Ramos la relacionó con ciertos procesos de imitación cultural y el sentimiento de inferioridad.",
+      "observaciones": "La autodenigración supone menospreciar lo propio; Ramos la relacionó con ciertos procesos de imitación cultural y el sentimiento de inferioridad."
+    },
+    {
+      "id": 6,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué postura sería una respuesta crítica a la tesis de Samuel Ramos?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Aceptar como naturales todos los estereotipos nacionales",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prohibir cualquier comparación intercultural",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Estudiar el contexto histórico sin generalizar a toda la población",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Las tesis de Ramos son interpretaciones filosóficas situadas en su época. Pueden discutirse sin convertir los estereotipos en hechos sobre cada mexicano.",
+      "observaciones": "Las tesis de Ramos son interpretaciones filosóficas situadas en su época. Pueden discutirse sin convertir los estereotipos en hechos sobre cada mexicano."
+    },
+    {
+      "id": 7,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál es el tema central de El laberinto de la soledad de Octavio Paz?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La identidad mexicana y sus tensiones históricas y culturales",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La bioquímica del aprendizaje",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El origen de la computación",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Paz reflexiona sobre las máscaras, la soledad, las fiestas, la historia y los símbolos que intervienen en la construcción de la identidad mexicana.",
+      "observaciones": "Paz reflexiona sobre las máscaras, la soledad, las fiestas, la historia y los símbolos que intervienen en la construcción de la identidad mexicana."
+    },
+    {
+      "id": 8,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿En qué año apareció la primera edición de El laberinto de la soledad?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "1934",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "1950",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "1992",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La primera edición de El laberinto de la soledad es de 1950. La edición de 1959 incorporó cambios, por lo que conviene distinguir ambas fechas.",
+      "observaciones": "La primera edición de El laberinto de la soledad es de 1950. La edición de 1959 incorporó cambios, por lo que conviene distinguir ambas fechas."
+    },
+    {
+      "id": 9,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué sugiere la metáfora de las máscaras en la reflexión de Octavio Paz?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Que la identidad depende solo del vestuario",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que las personas no tienen historia",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que ciertos comportamientos ocultan vulnerabilidad y sentimientos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Paz emplea la idea de máscaras para examinar formas de reserva y protección simbólica; es una interpretación cultural, no una descripción universal.",
+      "observaciones": "Paz emplea la idea de máscaras para examinar formas de reserva y protección simbólica; es una interpretación cultural, no una descripción universal."
+    },
+    {
+      "id": 10,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Por qué es incorrecto estudiar los ensayos de Paz como verdades psicológicas indiscutibles?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Porque ofrecen interpretaciones históricas y literarias debatibles",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Porque son manuales de neurociencia",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Porque eliminan la necesidad de analizar fuentes",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Los ensayos interpretan fenómenos culturales desde una perspectiva particular. Su valor no implica que cada afirmación describa a todos los individuos.",
+      "observaciones": "Los ensayos interpretan fenómenos culturales desde una perspectiva particular. Su valor no implica que cada afirmación describa a todos los individuos."
+    },
+    {
+      "id": 11,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿A qué obra pertenece el capítulo Los hijos de la Malinche?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Aires de familia",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El laberinto de la soledad",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Invitación a la estética",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Los hijos de la Malinche forma parte de El laberinto de la soledad. Allí Paz analiza símbolos, lenguaje e imaginarios vinculados con la historia mexicana.",
+      "observaciones": "Los hijos de la Malinche forma parte de El laberinto de la soledad. Allí Paz analiza símbolos, lenguaje e imaginarios vinculados con la historia mexicana."
+    },
+    {
+      "id": 12,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué relación aparece entre identidad nacional e historia en los apuntes?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La historia no influye en la identidad",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La identidad se determina solo por la genética",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Los procesos de conquista, independencia y transformaciones sociales influyen en la autocomprensión colectiva",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Los acontecimientos históricos afectan instituciones, discursos y memorias compartidas, por lo que forman parte del estudio de la identidad.",
+      "observaciones": "Los acontecimientos históricos afectan instituciones, discursos y memorias compartidas, por lo que forman parte del estudio de la identidad."
+    },
+    {
+      "id": 13,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Si una persona adopta modas globales y a la vez conserva prácticas comunitarias, ¿qué conclusión es más razonable?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La identidad puede construirse mediante influencias diversas",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La identidad cultural desaparece automáticamente",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La identidad no tiene relación con la sociedad",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La identidad no es estática ni puramente individual: incorpora tradiciones, experiencias personales e intercambios con otras culturas.",
+      "observaciones": "La identidad no es estática ni puramente individual: incorpora tradiciones, experiencias personales e intercambios con otras culturas."
+    },
+    {
+      "id": 14,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué distingue a la filosofía mexicana de una colección de datos turísticos?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Su interés exclusivo por las fiestas",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Su análisis argumentado de problemas de identidad, sentido y sociedad",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Su rechazo a todas las ciencias",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La reflexión filosófica analiza conceptos, presupuestos y explicaciones. No consiste solo en enumerar manifestaciones culturales.",
+      "observaciones": "La reflexión filosófica analiza conceptos, presupuestos y explicaciones. No consiste solo en enumerar manifestaciones culturales."
+    },
+    {
+      "id": 15,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál comparación entre Ramos y Paz es correcta?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Ambos escribieron exactamente el mismo libro",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Paz inventó el concepto de aporofobia y Ramos el de meritocracia",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Ambos estudian la identidad mexicana, pero con obras y enfoques distintos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Ramos analiza la cultura y ciertas autopercepciones; Paz reflexiona ensayísticamente sobre símbolos, conductas e historia. No deben confundirse sus libros.",
+      "observaciones": "Ramos analiza la cultura y ciertas autopercepciones; Paz reflexiona ensayísticamente sobre símbolos, conductas e historia. No deben confundirse sus libros."
+    },
+    {
+      "id": 16,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál ejemplo expresa una actitud de análisis crítico ante una generalización sobre el mexicano?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Pedir evidencia, revisar el contexto y reconocer diferencias entre individuos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Asumir que todo habitante tiene los mismos rasgos",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Repetir el estereotipo sin cuestionarlo",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El pensamiento filosófico examina argumentos y límites de las afirmaciones. Las generalizaciones sobre pueblos deben tratarse como tesis discutibles.",
+      "observaciones": "El pensamiento filosófico examina argumentos y límites de las afirmaciones. Las generalizaciones sobre pueblos deben tratarse como tesis discutibles."
+    },
+    {
+      "id": 17,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Quién escribió Aires de familia: cultura y sociedad en América Latina?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Octavio Paz",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Carlos Monsiváis",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Samuel Ramos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Carlos Monsiváis es autor de Aires de familia, ensayo publicado en 2000 que examina semejanzas y diferencias culturales en América Latina.",
+      "observaciones": "Carlos Monsiváis es autor de Aires de familia, ensayo publicado en 2000 que examina semejanzas y diferencias culturales en América Latina."
+    },
+    {
+      "id": 18,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál es el año de publicación de Aires de familia?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "1990",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "1950",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "2000",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La obra apareció en 2000 y obtuvo ese año el Premio Anagrama de Ensayo; la fecha 1990 anotada en una fotografía es incorrecta.",
+      "observaciones": "La obra apareció en 2000 y obtuvo ese año el Premio Anagrama de Ensayo; la fecha 1990 anotada en una fotografía es incorrecta."
+    },
+    {
+      "id": 19,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué caracteriza mejor la expresión aires de familia aplicada a América Latina?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Semejanzas históricas y culturales sin borrar las diferencias",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Una cultura idéntica en todos los países",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La inexistencia de procesos coloniales",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Monsiváis propone reconocer parecidos de familia, como historias y espacios culturales compartidos, sin negar la diversidad regional.",
+      "observaciones": "Monsiváis propone reconocer parecidos de familia, como historias y espacios culturales compartidos, sin negar la diversidad regional."
+    },
+    {
+      "id": 20,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál acontecimiento puede servir para analizar conexiones históricas entre países latinoamericanos?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La construcción de un solo idioma indígena continental",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Procesos de conquista, independencia y autoritarismo",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La ausencia de conflictos políticos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Los países de América Latina han vivido experiencias comparables, aunque no idénticas, de colonización, emancipación y gobiernos autoritarios.",
+      "observaciones": "Los países de América Latina han vivido experiencias comparables, aunque no idénticas, de colonización, emancipación y gobiernos autoritarios."
+    },
+    {
+      "id": 21,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Si dos países comparten ciertos géneros musicales, pero presentan diferencias de lenguaje y costumbres, ¿qué interpretación es más adecuada?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La cultura es exactamente la misma",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "No existe ninguna conexión cultural",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Hay semejanzas que coexisten con diferencias",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El concepto de aires de familia reconoce patrones compartidos y particularidades nacionales, regionales y sociales.",
+      "observaciones": "El concepto de aires de familia reconoce patrones compartidos y particularidades nacionales, regionales y sociales."
+    },
+    {
+      "id": 22,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué campo de estudio resulta central en las crónicas de Carlos Monsiváis?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La cultura popular y sus relaciones con la vida social",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La astronomía matemática",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La genética molecular",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Monsiváis observa prácticas urbanas, medios, espectáculos y discursos públicos para reflexionar sobre cambios culturales y sociales.",
+      "observaciones": "Monsiváis observa prácticas urbanas, medios, espectáculos y discursos públicos para reflexionar sobre cambios culturales y sociales."
+    },
+    {
+      "id": 23,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Por qué la escuela puede compararse entre países latinoamericanos?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Porque todas sus políticas son iguales",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Porque comparte retos sociales, pero cada sistema tiene su historia y organización",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Porque no influye en la cultura",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Es posible comparar desigualdad, políticas educativas y experiencias docentes, pero no afirmar que todos los sistemas funcionan de manera idéntica.",
+      "observaciones": "Es posible comparar desigualdad, políticas educativas y experiencias docentes, pero no afirmar que todos los sistemas funcionan de manera idéntica."
+    },
+    {
+      "id": 24,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál afirmación sobre neoliberalismo y América Latina es más defendible?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Produce siempre los mismos efectos en cada país",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Impide cualquier intercambio cultural",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Es un proceso económico y político que puede compararse en contextos distintos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Los cambios asociados con políticas neoliberales afectan a las sociedades de formas variables. Su estudio requiere atender al contexto histórico y nacional.",
+      "observaciones": "Los cambios asociados con políticas neoliberales afectan a las sociedades de formas variables. Su estudio requiere atender al contexto histórico y nacional."
+    },
+    {
+      "id": 25,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué pregunta corresponde mejor a la ética?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "¿Qué razones justifican que una acción sea buena o justa?",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "¿Cuántos habitantes tiene una ciudad?",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "¿Qué temperatura alcanzó un metal?",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La ética es una reflexión filosófica crítica sobre la conducta, los valores y las razones para actuar; se distingue de preguntas puramente descriptivas.",
+      "observaciones": "La ética es una reflexión filosófica crítica sobre la conducta, los valores y las razones para actuar; se distingue de preguntas puramente descriptivas."
+    },
+    {
+      "id": 26,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué se entiende por moral en su sentido general?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Un sistema de fórmulas químicas",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prácticas, normas y valores que orientan la conducta en un grupo o persona",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Una técnica para construir edificios",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La moral abarca normas, costumbres y valoraciones vividas; la ética pregunta cómo fundamentarlas y evaluarlas críticamente.",
+      "observaciones": "La moral abarca normas, costumbres y valoraciones vividas; la ética pregunta cómo fundamentarlas y evaluarlas críticamente."
+    },
+    {
+      "id": 27,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál es la diferencia más precisa entre ética y moral?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Son términos absolutamente ajenos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Ética significa exclusivamente obedecer una ley",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La moral alude a normas vividas; la ética las examina y fundamenta",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La distinción es didáctica: ética como reflexión filosófica y moral como conjunto de normas y prácticas. En algunos contextos los términos se superponen.",
+      "observaciones": "La distinción es didáctica: ética como reflexión filosófica y moral como conjunto de normas y prácticas. En algunos contextos los términos se superponen."
+    },
+    {
+      "id": 28,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un grupo mantiene una costumbre discriminatoria desde hace décadas. ¿Qué aporta la reflexión ética?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Cuestionar si la costumbre es justificable y respeta derechos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Declarar correcta cualquier práctica antigua",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Negarse a escuchar a los afectados",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Que algo sea habitual no garantiza su justicia. La ética permite revisar las normas mediante argumentos y principios como dignidad e igualdad.",
+      "observaciones": "Que algo sea habitual no garantiza su justicia. La ética permite revisar las normas mediante argumentos y principios como dignidad e igualdad."
+    },
+    {
+      "id": 29,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué relación propone Aristóteles entre hábitos y virtud?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Las virtudes se heredan completamente",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Las virtudes éticas se cultivan mediante práctica y formación del carácter",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Las virtudes dependen solo de la riqueza",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Para Aristóteles, la formación de hábitos y la deliberación práctica tienen un papel central en el desarrollo de virtudes como valentía y templanza.",
+      "observaciones": "Para Aristóteles, la formación de hábitos y la deliberación práctica tienen un papel central en el desarrollo de virtudes como valentía y templanza."
+    },
+    {
+      "id": 30,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Con qué concepto se relaciona principalmente la ética de Kant en los apuntes?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El consumo como único fin",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La eliminación de la autonomía",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El deber moral y el respeto a las personas",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La ética kantiana destaca el deber y el valor de actuar conforme a principios racionales que respeten a las personas como fines, no solo como medios.",
+      "observaciones": "La ética kantiana destaca el deber y el valor de actuar conforme a principios racionales que respeten a las personas como fines, no solo como medios."
+    },
+    {
+      "id": 31,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué expresa mejor la dignidad humana?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El valor que corresponde a toda persona, con independencia de su riqueza o estatus",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Un premio exclusivo para estudiantes sobresalientes",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Una propiedad que se pierde al quedar sin empleo",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La dignidad no depende del dinero, la fama ni del rendimiento; sirve de fundamento para criticar la humillación y la discriminación.",
+      "observaciones": "La dignidad no depende del dinero, la fama ni del rendimiento; sirve de fundamento para criticar la humillación y la discriminación."
+    },
+    {
+      "id": 32,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Por qué la ética es relevante en la educación?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Porque evita la necesidad de razonar",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Porque ayuda a deliberar, formar carácter y convivir responsablemente",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Porque sustituye cualquier conocimiento académico",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La formación ética promueve la reflexión sobre consecuencias, hábitos, justicia, cuidado y responsabilidad en la vida personal y colectiva.",
+      "observaciones": "La formación ética promueve la reflexión sobre consecuencias, hábitos, justicia, cuidado y responsabilidad en la vida personal y colectiva."
+    },
+    {
+      "id": 33,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué significa que no exista una escuela completamente neutra en valores?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Que todos los docentes enseñan la misma ideología",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que las materias científicas carecen de métodos",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que las decisiones escolares expresan prioridades y normas, incluso cuando no se explicitan",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La organización, evaluación y convivencia escolar transmiten valores. Reconocerlo permite analizarlos críticamente, no asumir adoctrinamiento inevitable.",
+      "observaciones": "La organización, evaluación y convivencia escolar transmiten valores. Reconocerlo permite analizarlos críticamente, no asumir adoctrinamiento inevitable."
+    },
+    {
+      "id": 34,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un estudiante ayuda a un compañero aunque no reciba puntos extra. ¿Qué motivo muestra?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Solidaridad y preocupación por otra persona",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Aporofobia",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Racionalidad exclusivamente instrumental",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Ayudar sin una recompensa puede expresar cooperación y consideración moral; contrasta con actuar solo por el beneficio propio.",
+      "observaciones": "Ayudar sin una recompensa puede expresar cooperación y consideración moral; contrasta con actuar solo por el beneficio propio."
+    },
+    {
+      "id": 35,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué se entiende por cuidado de sí en los apuntes?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Evitar toda relación social",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Conocerse, deliberar y hacerse responsable de las consecuencias de las decisiones",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Procurar éxito económico a cualquier costo",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El cuidado de sí implica reflexión sobre necesidades, hábitos, límites y consecuencias; no equivale a egoísmo o aislamiento.",
+      "observaciones": "El cuidado de sí implica reflexión sobre necesidades, hábitos, límites y consecuencias; no equivale a egoísmo o aislamiento."
+    },
+    {
+      "id": 36,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Cuando la escuela analiza prejuicios e invita a argumentar, promueve principalmente…",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La obediencia sin preguntas",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El relativismo de que toda acción vale igual",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El juicio crítico y la responsabilidad moral",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La deliberación ética permite fundamentar decisiones, escuchar razones y revisar prejuicios sin renunciar al respeto a los demás.",
+      "observaciones": "La deliberación ética permite fundamentar decisiones, escuchar razones y revisar prejuicios sin renunciar al respeto a los demás."
+    },
+    {
+      "id": 37,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué significa aporofobia según Adela Cortina?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Rechazo, desprecio o aversión hacia las personas pobres",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Temor específico a los libros",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Amor exclusivo por la riqueza",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Adela Cortina acuñó el término para reconocer y criticar la discriminación dirigida a personas por su pobreza o falta de recursos.",
+      "observaciones": "Adela Cortina acuñó el término para reconocer y criticar la discriminación dirigida a personas por su pobreza o falta de recursos."
+    },
+    {
+      "id": 38,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Quién desarrolló y difundió el concepto de aporofobia?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Michael Sandel",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Adela Cortina",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Octavio Paz",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La filósofa Adela Cortina ha desarrollado el concepto de aporofobia y sus consecuencias para la dignidad y la ciudadanía democrática.",
+      "observaciones": "La filósofa Adela Cortina ha desarrollado el concepto de aporofobia y sus consecuencias para la dignidad y la ciudadanía democrática."
+    },
+    {
+      "id": 39,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un restaurante recibe amablemente a un turista rico, pero excluye a una persona pobre por su apariencia. ¿Qué problema ilustra?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La templanza aristotélica",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La racionalidad moral",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La aporofobia",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El rechazo se dirige a la condición socioeconómica y a los prejuicios asociados con la pobreza, no necesariamente al origen extranjero.",
+      "observaciones": "El rechazo se dirige a la condición socioeconómica y a los prejuicios asociados con la pobreza, no necesariamente al origen extranjero."
+    },
+    {
+      "id": 40,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál acción escolar ayuda a combatir la aporofobia?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Promover igualdad de trato y revisar los prejuicios económicos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Separar a estudiantes por el ingreso familiar",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Justificar burlas por no tener recursos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Una escuela incluyente garantiza respeto, combate la estigmatización y desarrolla reflexión ética sobre desigualdad y derechos.",
+      "observaciones": "Una escuela incluyente garantiza respeto, combate la estigmatización y desarrolla reflexión ética sobre desigualdad y derechos."
+    },
+    {
+      "id": 41,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Por qué la aporofobia afecta la dignidad humana?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Porque impide aprender matemáticas",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Porque trata a algunas personas como menos valiosas por su condición económica",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Porque elimina la diversidad cultural",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El rechazo por pobreza asigna valor social según los recursos, en contradicción con el principio de igual dignidad de todas las personas.",
+      "observaciones": "El rechazo por pobreza asigna valor social según los recursos, en contradicción con el principio de igual dignidad de todas las personas."
+    },
+    {
+      "id": 42,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál es la idea general de un contrato social?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Un acuerdo para fijar únicamente los precios comerciales",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Una técnica de ahorro individual",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Una justificación del orden político basada en acuerdos o consentimiento",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Las teorías contractualistas explican la legitimidad de la autoridad mediante distintas formas de pacto o consentimiento; no todas tienen las mismas finalidades.",
+      "observaciones": "Las teorías contractualistas explican la legitimidad de la autoridad mediante distintas formas de pacto o consentimiento; no todas tienen las mismas finalidades."
+    },
+    {
+      "id": 43,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué diferencia es correcta entre Locke y Rousseau en el contractualismo?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Locke destaca derechos y propiedad; Rousseau resalta la voluntad general y la libertad política",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Ambos sostienen exactamente la misma teoría",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Rousseau escribió El hombre unidimensional",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Las teorías del contrato social varían: Locke subraya derechos individuales y propiedad; Rousseau se ocupa de soberanía popular y voluntad general.",
+      "observaciones": "Las teorías del contrato social varían: Locke subraya derechos individuales y propiedad; Rousseau se ocupa de soberanía popular y voluntad general."
+    },
+    {
+      "id": 44,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Por qué ayudar a una persona pobre puede considerarse un asunto de justicia y no solo de caridad?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Porque la ayuda elimina toda obligación estatal",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Porque la sociedad debe considerar derechos, condiciones y oportunidades equitativas",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Porque las personas pobres carecen de autonomía",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La justicia social examina instituciones, acceso a recursos y derechos. La solidaridad personal es valiosa, pero no sustituye las responsabilidades colectivas.",
+      "observaciones": "La justicia social examina instituciones, acceso a recursos y derechos. La solidaridad personal es valiosa, pero no sustituye las responsabilidades colectivas."
+    },
+    {
+      "id": 45,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué significa reconocer el carácter intersubjetivo de la ética?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Que toda persona decide sin efectos sobre nadie",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que las decisiones nunca requieren justificación",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que nuestras acciones y valores se construyen también en relación con otros",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La ética atiende a vínculos, responsabilidades compartidas, diálogo y reconocimiento de otras personas, no solo a preferencias aisladas.",
+      "observaciones": "La ética atiende a vínculos, responsabilidades compartidas, diálogo y reconocimiento de otras personas, no solo a preferencias aisladas."
+    },
+    {
+      "id": 46,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Quién es autor de La tiranía del mérito?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Michael J. Sandel",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Max Weber",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Herbert Marcuse",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La tiranía del mérito fue escrita por Michael J. Sandel y publicada en 2020. En el apunte aparece una asociación confusa con Weber.",
+      "observaciones": "La tiranía del mérito fue escrita por Michael J. Sandel y publicada en 2020. En el apunte aparece una asociación confusa con Weber."
+    },
+    {
+      "id": 47,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué crítica central hace Sandel a una meritocracia rígida?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Que el esfuerzo nunca importe",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que ignore la suerte y las desigualdades, y convierta el éxito en superioridad moral",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que la educación no forme parte de la sociedad",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Sandel cuestiona la creencia de que quienes triunfan merecen todo y quienes fracasan son culpables por completo, sin atender circunstancias y oportunidades.",
+      "observaciones": "Sandel cuestiona la creencia de que quienes triunfan merecen todo y quienes fracasan son culpables por completo, sin atender circunstancias y oportunidades."
+    },
+    {
+      "id": 48,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una beca se asigna considerando calificaciones, pero también obstáculos socioeconómicos. ¿Qué reconoce esta política?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Que la pobreza es una falta moral",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que el talento nunca cuenta",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que el rendimiento puede estar condicionado por oportunidades desiguales",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La evaluación de méritos puede ser útil, pero una noción justa debe considerar las condiciones sociales que facilitan u obstaculizan los logros.",
+      "observaciones": "La evaluación de méritos puede ser útil, pero una noción justa debe considerar las condiciones sociales que facilitan u obstaculizan los logros."
+    },
+    {
+      "id": 49,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál es la diferencia entre mérito y meritocracia?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El mérito atribuye valor a logros o esfuerzos; la meritocracia organiza recompensas según criterios de mérito",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Son siempre sinónimos de humildad",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El mérito significa despreciar al pobre",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Es posible reconocer un esfuerzo sin aceptar que todas las posiciones sociales deban explicarse únicamente por méritos individuales.",
+      "observaciones": "Es posible reconocer un esfuerzo sin aceptar que todas las posiciones sociales deban explicarse únicamente por méritos individuales."
+    },
+    {
+      "id": 50,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué efecto ético negativo puede tener pensar que el éxito es siempre puramente individual?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Fomentar el reconocimiento de la ayuda colectiva",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Promover arrogancia y desprecio por quienes enfrentan dificultades",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Reconocer el papel de la suerte",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Una visión individualista extrema puede ocultar apoyos familiares, instituciones y desigualdad, debilitando la solidaridad social.",
+      "observaciones": "Una visión individualista extrema puede ocultar apoyos familiares, instituciones y desigualdad, debilitando la solidaridad social."
+    },
+    {
+      "id": 51,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué relación hay entre meritocracia y educación en los apuntes?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La escuela no participa en la distribución de oportunidades",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La educación garantiza resultados idénticos a todos",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Las evaluaciones y credenciales pueden influir en recompensas y posiciones sociales",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Las instituciones educativas certifican aprendizajes y abren o limitan oportunidades; conviene evaluar críticamente cómo operan sus criterios.",
+      "observaciones": "Las instituciones educativas certifican aprendizajes y abren o limitan oportunidades; conviene evaluar críticamente cómo operan sus criterios."
+    },
+    {
+      "id": 52,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál respuesta se alinea mejor con la crítica de Sandel?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Reconocer el esfuerzo sin olvidar el azar, la interdependencia y el bien común",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Afirmar que toda persona con bajos ingresos carece de disciplina",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Premiar exclusivamente el origen familiar",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La propuesta de Sandel invita a valorar el trabajo, la humildad y la solidaridad, y a cuestionar las jerarquías morales del éxito.",
+      "observaciones": "La propuesta de Sandel invita a valorar el trabajo, la humildad y la solidaridad, y a cuestionar las jerarquías morales del éxito."
+    },
+    {
+      "id": 53,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Quién escribió La ética protestante y el espíritu del capitalismo?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Adela Cortina",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Max Weber",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Samuel Ramos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Max Weber publicó sus ensayos en 1904 y 1905 para investigar conexiones históricas entre ciertas creencias religiosas y formas de conducta económica.",
+      "observaciones": "Max Weber publicó sus ensayos en 1904 y 1905 para investigar conexiones históricas entre ciertas creencias religiosas y formas de conducta económica."
+    },
+    {
+      "id": 54,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué tesis sintetiza mejor el estudio de Weber?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Que toda persona protestante se vuelve rica",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que el capitalismo nació únicamente por una causa religiosa",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que ciertas formas de ascetismo protestante favorecieron disposiciones compatibles con el capitalismo moderno",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Weber estudia afinidades históricas entre disciplina laboral, vocación, ahorro y racionalización económica; no propone una causa única.",
+      "observaciones": "Weber estudia afinidades históricas entre disciplina laboral, vocación, ahorro y racionalización económica; no propone una causa única."
+    },
+    {
+      "id": 55,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué significa vocación o profesión en el argumento de Weber?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Entender el trabajo como actividad dotada de significado y obligación",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "No trabajar para conservar la fe",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Buscar solo entretenimiento durante el día",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La idea de vocación profesional refuerza el valor moral de la actividad cotidiana en algunas tradiciones del protestantismo ascético.",
+      "observaciones": "La idea de vocación profesional refuerza el valor moral de la actividad cotidiana en algunas tradiciones del protestantismo ascético."
+    },
+    {
+      "id": 56,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué conducta ejemplifica el ascetismo intramundano estudiado por Weber?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Gastar todos los ingresos en lujos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Trabajar sistemáticamente y evitar el consumo ostentoso",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Abandonar toda actividad económica",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La disciplina en la vida cotidiana y la moderación del consumo podían propiciar ahorro y reinversión; Weber los analiza como fenómenos históricos.",
+      "observaciones": "La disciplina en la vida cotidiana y la moderación del consumo podían propiciar ahorro y reinversión; Weber los analiza como fenómenos históricos."
+    },
+    {
+      "id": 57,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál conjunto corresponde a valores de la ética del trabajo ascético que aparecen en los apuntes?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Desorden, ocio y desprecio de la responsabilidad",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Violencia, prestigio y azar",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Disciplina, laboriosidad, ahorro y frugalidad",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La disciplina del trabajo y la frugalidad se relacionan con la ética profesional del protestantismo ascético descrita por Weber.",
+      "observaciones": "La disciplina del trabajo y la frugalidad se relacionan con la ética profesional del protestantismo ascético descrita por Weber."
+    },
+    {
+      "id": 58,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué es la racionalización en el análisis de la modernidad?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La organización creciente de acciones e instituciones mediante reglas y cálculo",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La eliminación completa de la ciencia",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La preferencia exclusiva por tradiciones sin examen",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La racionalización describe procesos de organización, cálculo y previsibilidad en instituciones y prácticas modernas; no equivale a sabiduría moral.",
+      "observaciones": "La racionalización describe procesos de organización, cálculo y previsibilidad en instituciones y prácticas modernas; no equivale a sabiduría moral."
+    },
+    {
+      "id": 59,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué proceso supone la secularización?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Que desaparecen todas las creencias religiosas de inmediato",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que instituciones y ámbitos de la vida social adquieren mayor autonomía respecto de la autoridad religiosa",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que toda escuela se vuelve una empresa comercial",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La secularización alude a cambios en la presencia social y política de la religión; no exige que cada individuo deje de creer.",
+      "observaciones": "La secularización alude a cambios en la presencia social y política de la religión; no exige que cada individuo deje de creer."
+    },
+    {
+      "id": 60,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué diferencia hay entre razón y racionalidad aplicada?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La razón depende exclusivamente del salario",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La racionalidad carece de fines",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La razón es una capacidad de pensar; la racionalidad describe modos de organizar y justificar acciones",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La razón alude a una facultad humana; hablamos de racionalidades específicas cuando analizamos cómo se usan criterios y medios para actuar.",
+      "observaciones": "La razón alude a una facultad humana; hablamos de racionalidades específicas cuando analizamos cómo se usan criterios y medios para actuar."
+    },
+    {
+      "id": 61,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una empresa define horarios rígidos, procedimientos y metas cuantificables. ¿Qué aspecto de la modernidad ilustra?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La racionalización organizativa",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La ausencia de instituciones",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El rechazo de toda previsibilidad",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Las reglas y mediciones sistemáticas muestran racionalización. Su eficiencia puede estudiarse aparte de su justicia o de sus efectos humanos.",
+      "observaciones": "Las reglas y mediciones sistemáticas muestran racionalización. Su eficiencia puede estudiarse aparte de su justicia o de sus efectos humanos."
+    },
+    {
+      "id": 62,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Quién escribió El hombre unidimensional?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Max Weber",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Herbert Marcuse",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Carlos Monsiváis",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Herbert Marcuse publicó El hombre unidimensional en 1964 para analizar la sociedad industrial avanzada y el debilitamiento del pensamiento crítico.",
+      "observaciones": "Herbert Marcuse publicó El hombre unidimensional en 1964 para analizar la sociedad industrial avanzada y el debilitamiento del pensamiento crítico."
+    },
+    {
+      "id": 63,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué describe la expresión hombre unidimensional en Marcuse?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Una persona con una sola capacidad cognitiva",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Una condición biológica del cerebro",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Una forma de pensamiento adaptada al orden dominante, con poca capacidad crítica",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La unidimensionalidad es una crítica social y filosófica: se reducen las posibilidades de imaginar alternativas a las instituciones existentes.",
+      "observaciones": "La unidimensionalidad es una crítica social y filosófica: se reducen las posibilidades de imaginar alternativas a las instituciones existentes."
+    },
+    {
+      "id": 64,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál es un problema de la sociedad de consumo según Marcuse?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Confundir necesidades reales con deseos creados y reforzados socialmente",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Eliminar toda influencia de la publicidad",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Garantizar automáticamente libertad plena al comprar",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Marcuse estudia cómo la producción y la comunicación pueden reforzar necesidades socialmente inducidas y conformidad con el sistema.",
+      "observaciones": "Marcuse estudia cómo la producción y la comunicación pueden reforzar necesidades socialmente inducidas y conformidad con el sistema."
+    },
+    {
+      "id": 65,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cómo se relacionan tecnología y libertad en una lectura crítica de Marcuse?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La tecnología siempre impide pensar",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Las herramientas pueden facilitar la vida, pero también servir a la dominación y al control",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Todo dispositivo garantiza emancipación",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Marcuse no exige negar toda técnica: su preocupación es cómo se organiza socialmente y con qué fines se emplea.",
+      "observaciones": "Marcuse no exige negar toda técnica: su preocupación es cómo se organiza socialmente y con qué fines se emplea."
+    },
+    {
+      "id": 66,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una red digital recomienda contenidos cada vez más semejantes y limita perspectivas alternativas. ¿Qué concepto permite analizar el caso?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El sentimiento de inferioridad de Ramos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La voluntad general de Rousseau",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La reducción del pensamiento crítico o unidimensionalidad",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La analogía ilustra cómo ciertos sistemas de información pueden reforzar visiones únicas; no significa que Marcuse estudiara redes sociales actuales.",
+      "observaciones": "La analogía ilustra cómo ciertos sistemas de información pueden reforzar visiones únicas; no significa que Marcuse estudiara redes sociales actuales."
+    },
+    {
+      "id": 67,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué diferencia distingue racionalidad instrumental de racionalidad moral?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La primera busca medios eficaces para fines; la segunda examina si los fines y consecuencias son justificables",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Ambas consisten en maximizar ventas",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La racionalidad moral excluye toda reflexión",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El éxito técnico de un medio no demuestra por sí mismo que la meta sea justa: la deliberación moral pregunta por dignidad, derechos y efectos.",
+      "observaciones": "El éxito técnico de un medio no demuestra por sí mismo que la meta sea justa: la deliberación moral pregunta por dignidad, derechos y efectos."
+    },
+    {
+      "id": 68,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una aplicación mejora la productividad, pero vigila permanentemente a trabajadores. ¿Cuál es la pregunta ética más importante?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "¿Cuál es su color favorito?",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "¿La eficiencia justifica limitar privacidad y autonomía?",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "¿Cuántas letras tiene el nombre de la aplicación?",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La evaluación tecnológica no debe quedarse en la eficacia. También debe examinar condiciones de trabajo, privacidad, libertad y posibles daños.",
+      "observaciones": "La evaluación tecnológica no debe quedarse en la eficacia. También debe examinar condiciones de trabajo, privacidad, libertad y posibles daños."
+    },
+    {
+      "id": 69,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál enunciado diferencia a Weber y Marcuse?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Weber escribió El laberinto de la soledad y Marcuse Aires de familia",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Ambos atribuyeron exactamente la misma teoría a la tecnología",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Weber estudió racionalización y capitalismo; Marcuse criticó dominación y pensamiento unidimensional",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Weber reconstruye conexiones históricas y formas de racionalidad; Marcuse examina críticamente la sociedad industrial avanzada y sus mecanismos de integración.",
+      "observaciones": "Weber reconstruye conexiones históricas y formas de racionalidad; Marcuse examina críticamente la sociedad industrial avanzada y sus mecanismos de integración."
+    },
+    {
+      "id": 70,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué estudia la estética como rama filosófica?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La experiencia sensible, las categorías estéticas y las relaciones con el arte y la realidad",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Solo el valor comercial de una pintura",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Únicamente las técnicas de impresión",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La estética estudia experiencias y valoraciones como lo bello, lo feo, lo sublime o lo grotesco, tanto dentro como fuera del arte.",
+      "observaciones": "La estética estudia experiencias y valoraciones como lo bello, lo feo, lo sublime o lo grotesco, tanto dentro como fuera del arte."
+    },
+    {
+      "id": 71,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Quién escribió Invitación a la estética?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Octavio Paz",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Adolfo Sánchez Vázquez",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Max Weber",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Invitación a la estética es una obra de Adolfo Sánchez Vázquez publicada en 1992, dedicada a examinar la experiencia estética en sentido amplio.",
+      "observaciones": "Invitación a la estética es una obra de Adolfo Sánchez Vázquez publicada en 1992, dedicada a examinar la experiencia estética en sentido amplio."
+    },
+    {
+      "id": 72,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿En qué año fue publicada Invitación a la estética?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "1950",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "1934",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "1992",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La obra se publicó en 1992; en los apuntes aparecen además décadas de discusión sobre arte y revolución que no deben confundirse con esa fecha editorial.",
+      "observaciones": "La obra se publicó en 1992; en los apuntes aparecen además décadas de discusión sobre arte y revolución que no deben confundirse con esa fecha editorial."
+    },
+    {
+      "id": 73,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál de las siguientes es una categoría estética mencionada en las notas?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Lo sublime",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La plusvalía",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La secularización",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Lo sublime es una categoría estética relacionada con experiencias de grandeza o intensidad que pueden exceder la idea común de belleza.",
+      "observaciones": "Lo sublime es una categoría estética relacionada con experiencias de grandeza o intensidad que pueden exceder la idea común de belleza."
+    },
+    {
+      "id": 74,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Si una representación artística provoca inquietud por algo deformado y extraño, ¿qué categoría podría utilizarse?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La vocación laboral",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Lo grotesco",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La predestinación",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Lo grotesco es una categoría estética que puede combinar deformación, extrañeza, comicidad o inquietud; no equivale sencillamente a algo feo.",
+      "observaciones": "Lo grotesco es una categoría estética que puede combinar deformación, extrañeza, comicidad o inquietud; no equivale sencillamente a algo feo."
+    },
+    {
+      "id": 75,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué diferencia hay entre educación artística y educación estética?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La primera no tiene relación con la sensibilidad",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Ambas se reducen a memorizar pintores",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La artística se centra en prácticas y lenguajes del arte; la estética amplía la sensibilidad ante experiencias diversas",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La educación estética no se limita a formar artistas; busca desarrollar atención, percepción y valoración de formas sensibles en el arte y la vida cotidiana.",
+      "observaciones": "La educación estética no se limita a formar artistas; busca desarrollar atención, percepción y valoración de formas sensibles en el arte y la vida cotidiana."
+    },
+    {
+      "id": 76,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una estudiante aprecia el diseño de una plaza pública y reflexiona sobre cómo se vive ese espacio. ¿Qué evidencia?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Experiencia estética fuera de un museo",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Exclusivamente formación en pintura académica",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Imposibilidad de pensar críticamente",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La experiencia estética puede ocurrir en espacios públicos, mercados, escuelas y objetos cotidianos, no solo en galerías.",
+      "observaciones": "La experiencia estética puede ocurrir en espacios públicos, mercados, escuelas y objetos cotidianos, no solo en galerías."
+    },
+    {
+      "id": 77,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Por qué la belleza no agota el campo de la estética?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Porque la estética solo estudia lo útil",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Porque también comprende lo feo, lo trágico, lo cómico, lo sublime y lo grotesco",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Porque todo arte debe ser idéntico",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Las categorías estéticas permiten analizar experiencias de muy distinto tono, sin limitar el arte o la sensibilidad a lo agradable.",
+      "observaciones": "Las categorías estéticas permiten analizar experiencias de muy distinto tono, sin limitar el arte o la sensibilidad a lo agradable."
+    },
+    {
+      "id": 78,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué preocupación aparece en los apuntes sobre mercantilización del arte?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Que toda obra necesita marco",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que se prohíba enseñar historia del arte",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que el valor de mercado desplace la experiencia y el sentido de la obra",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La crítica a la mercantilización cuestiona reducir el arte a mercancía o precio, aunque no implica que toda compraventa sea incompatible con su valor estético.",
+      "observaciones": "La crítica a la mercantilización cuestiona reducir el arte a mercancía o precio, aunque no implica que toda compraventa sea incompatible con su valor estético."
+    },
+    {
+      "id": 79,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál relación es compatible con la estética de Sánchez Vázquez?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La experiencia estética está vinculada con prácticas sociales e históricas",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Solo la tradición europea puede producir experiencias estéticas",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Las personas sin educación artística carecen de toda sensibilidad",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Sánchez Vázquez aborda la estética de manera abierta, histórica y social, y considera situaciones estéticas más allá de las bellas artes.",
+      "observaciones": "Sánchez Vázquez aborda la estética de manera abierta, histórica y social, y considera situaciones estéticas más allá de las bellas artes."
+    },
+    {
+      "id": 80,
+      "materia": "Filosofía",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué estrategia de enseñanza desarrolla mejor la conciencia estética?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Repetir una definición sin observar ejemplos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Comparar críticamente una obra, un mercado y un espacio público para reconocer experiencias distintas",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Calificar cada objeto solo por su precio",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La comparación de experiencias cotidianas y artísticas ayuda a afinar percepción, argumentación y valoración sin imponer un único criterio de belleza.",
+      "observaciones": "La comparación de experiencias cotidianas y artísticas ayuda a afinar percepción, argumentación y valoración sin imponer un único criterio de belleza."
+    }
+  ]
+}
