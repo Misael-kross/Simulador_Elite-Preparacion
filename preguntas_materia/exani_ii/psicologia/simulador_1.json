@@ -1,0 +1,2337 @@
+{
+  "nombre": "ELITE EXANI-II | Psicología | Banco de repaso 1 (80 reactivos)",
+  "nivel": "Universidad",
+  "institucion": "EXANI II",
+  "version": "1.0",
+  "configuracion": {
+    "duracion_minutos": 120,
+    "contador_permitido": true,
+    "contador_activo_por_defecto": false,
+    "respuestas_ocultas_por_defecto": true,
+    "cerrar_automaticamente": true,
+    "permitir_revision": true,
+    "mostrar_resultados_por_materia": true
+  },
+  "preguntas": [
+    {
+      "id": 1,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál definición expresa mejor el aprendizaje?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Recepción momentánea de información sin modificación posterior",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Cambio relativamente duradero de conocimientos o capacidades asociado a experiencia y práctica",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Reacción refleja involuntaria ante cualquier estímulo",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Los apuntes definen el aprendizaje como un proceso de adquisición o fortalecimiento que puede expresarse en conocimientos, habilidades y conductas.",
+      "observaciones": "Los apuntes definen el aprendizaje como un proceso de adquisición o fortalecimiento que puede expresarse en conocimientos, habilidades y conductas."
+    },
+    {
+      "id": 2,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Según el esquema de los apuntes, ¿qué fase sigue al acceso a la información?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Procesamiento y comprensión",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Evaluación y retroalimentación",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Aplicación y transferencia",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El esquema didáctico presenta acceso, procesamiento, retención, aplicación y evaluación.",
+      "observaciones": "El esquema didáctico presenta acceso, procesamiento, retención, aplicación y evaluación."
+    },
+    {
+      "id": 3,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una estudiante relaciona una idea nueva con otra ya conocida. ¿Qué fase está realizando principalmente?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Retiro del andamiaje",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Procesamiento y comprensión",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Evaluación final de desempeño",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Comprender implica interpretar, organizar y relacionar la información con conocimientos previos.",
+      "observaciones": "Comprender implica interpretar, organizar y relacionar la información con conocimientos previos."
+    },
+    {
+      "id": 4,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál acción representa mejor una práctica de recuperación?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Subrayar todo el tema con el mismo color",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Leer el mismo párrafo sin intentar recordar",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Responder de memoria y después comprobar la respuesta",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Recuperar es evocar información previamente estudiada y contrastarla con una respuesta correcta.",
+      "observaciones": "Recuperar es evocar información previamente estudiada y contrastarla con una respuesta correcta."
+    },
+    {
+      "id": 5,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un alumno aplica lo aprendido sobre porcentajes para calcular un descuento real. ¿Qué muestra?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Exclusivamente recepción de información",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Abandono del conocimiento previo",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Transferencia del aprendizaje",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La transferencia consiste en usar lo aprendido en una situación diferente.",
+      "observaciones": "La transferencia consiste en usar lo aprendido en una situación diferente."
+    },
+    {
+      "id": 6,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué retroalimentación permite mejorar de manera más clara?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "“Tu argumento está bien planteado, pero falta justificar el segundo paso”",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "“Excelente”, sin indicar ningún criterio",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "“Mal, repítelo todo”",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La retroalimentación útil es específica, comprensible y orientada a los pasos siguientes.",
+      "observaciones": "La retroalimentación útil es específica, comprensible y orientada a los pasos siguientes."
+    },
+    {
+      "id": 7,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué caracteriza al alumno según los apuntes?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Participación activa con conocimientos previos, emociones e interacciones",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Recepción pasiva de toda información del profesor",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Aprendizaje determinado únicamente por la edad biológica",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Se destaca al alumno como participante activo y personal del proceso educativo.",
+      "observaciones": "Se destaca al alumno como participante activo y personal del proceso educativo."
+    },
+    {
+      "id": 8,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué afirmación describe mejor la memorización dentro del aprendizaje?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Siempre impide construir conocimientos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Es exactamente lo mismo que aprender significativamente",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Puede ser útil, pero por sí sola no garantiza comprensión ni transferencia",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Memoria y comprensión están relacionadas, pero recordar una frase no asegura saber aplicarla.",
+      "observaciones": "Memoria y comprensión están relacionadas, pero recordar una frase no asegura saber aplicarla."
+    },
+    {
+      "id": 9,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué secuencia respeta el esquema de aprendizaje proporcionado?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Acceso → comprensión → retención → aplicación → evaluación",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Aplicación → retención → evaluación → acceso → comprensión",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Comprensión → evaluación → acceso → retención → aplicación",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La presentación manuscrita organiza cinco fases progresivas con fines didácticos.",
+      "observaciones": "La presentación manuscrita organiza cinco fases progresivas con fines didácticos."
+    },
+    {
+      "id": 10,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál actividad revela mejor si el estudiante comprendió una idea?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Explicarla con sus palabras y aplicarla en un caso",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Copiar la definición cinco veces sin revisarla",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Reconocer que la vio antes, sin explicarla",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La explicación autónoma y el uso contextual muestran comprensión más allá del reconocimiento.",
+      "observaciones": "La explicación autónoma y el uso contextual muestran comprensión más allá del reconocimiento."
+    },
+    {
+      "id": 11,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "El constructivismo sostiene que conocer consiste principalmente en...",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "construir y reorganizar significados a partir de actividad y experiencia",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "repetir datos transmitidos sin interpretarlos",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "evitar relacionar lo nuevo con experiencias previas",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El constructivismo considera que la mente interpreta activamente la experiencia.",
+      "observaciones": "El constructivismo considera que la mente interpreta activamente la experiencia."
+    },
+    {
+      "id": 12,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Quién se asocia con asimilación y acomodación?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Jean Piaget",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Francisco Mora",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Carl Rogers",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Piaget explicó la adaptación cognitiva por medio de la asimilación y la acomodación.",
+      "observaciones": "Piaget explicó la adaptación cognitiva por medio de la asimilación y la acomodación."
+    },
+    {
+      "id": 13,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un niño interpreta un animal desconocido usando la categoría “perro”. ¿Qué proceso ilustra?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Coevaluación",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Acomodación",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Asimilación",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La asimilación incorpora una situación nueva a esquemas que ya existen.",
+      "observaciones": "La asimilación incorpora una situación nueva a esquemas que ya existen."
+    },
+    {
+      "id": 14,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "El niño descubre diferencias importantes y modifica su concepto de “perro”. ¿Qué proceso ilustra?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Acomodación",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Transferencia inmediata",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Recompensa externa",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La acomodación ajusta el esquema cuando no basta la explicación previa.",
+      "observaciones": "La acomodación ajusta el esquema cuando no basta la explicación previa."
+    },
+    {
+      "id": 15,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué autor enfatizó que el conocimiento nuevo debe relacionarse con conceptos previos?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "David Ausubel",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Fritz Perls",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Gordon Allport",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La teoría del aprendizaje significativo de Ausubel concede un papel central a los conocimientos previos.",
+      "observaciones": "La teoría del aprendizaje significativo de Ausubel concede un papel central a los conocimientos previos."
+    },
+    {
+      "id": 16,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál enunciado es correcto sobre el aprendizaje significativo de Ausubel?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Se define por reproducir literalmente información sin comprender",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Implica integrar ideas con sentido, no equivaler simplemente a memorizar",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Exige evitar siempre cualquier material expositivo",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Aprender significativamente requiere conexiones sustanciales y no arbitrarias entre conceptos.",
+      "observaciones": "Aprender significativamente requiere conexiones sustanciales y no arbitrarias entre conceptos."
+    },
+    {
+      "id": 17,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Antes de explicar ecosistemas, un docente presenta un esquema global de relaciones. ¿Qué recurso de Ausubel puede ser?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Organizador previo",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Condicionamiento reflejo",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Prueba de velocidad perceptual",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Un organizador previo ofrece un marco conceptual que ayuda a integrar la información siguiente.",
+      "observaciones": "Un organizador previo ofrece un marco conceptual que ayuda a integrar la información siguiente."
+    },
+    {
+      "id": 18,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué se asocia con Jerome Bruner?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Teoría de rasgos cardinales",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Aprendizaje por descubrimiento guiado",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Terapia centrada en el cliente",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Bruner estudió cómo los alumnos descubren patrones y principios con orientación didáctica.",
+      "observaciones": "Bruner estudió cómo los alumnos descubren patrones y principios con orientación didáctica."
+    },
+    {
+      "id": 19,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Por qué un error inesperado puede impulsar el aprendizaje constructivista?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Porque elimina automáticamente todas sus ideas previas",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Porque produce conflicto o desequilibrio que motiva revisar esquemas",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Porque demuestra que el alumno no debe volver a intentar",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Una discrepancia entre expectativa y realidad puede favorecer la reorganización del conocimiento.",
+      "observaciones": "Una discrepancia entre expectativa y realidad puede favorecer la reorganización del conocimiento."
+    },
+    {
+      "id": 20,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál actividad es más coherente con una clase constructivista?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Investigar un problema, contrastar ideas y justificar soluciones",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Copiar todo lo dicho por el docente sin preguntas",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Calificar únicamente la velocidad de escritura",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Las metodologías activas proponen exploración, reflexión y aplicación significativa.",
+      "observaciones": "Las metodologías activas proponen exploración, reflexión y aplicación significativa."
+    },
+    {
+      "id": 21,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Para Vygotsky, el desarrollo de funciones psicológicas superiores se comprende considerando...",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "únicamente la repetición individual de estímulos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "la interacción social mediada por cultura y lenguaje",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "solo la herencia biológica",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El enfoque sociocultural sostiene que las funciones superiores se desarrollan a través de prácticas sociales mediadas.",
+      "observaciones": "El enfoque sociocultural sostiene que las funciones superiores se desarrollan a través de prácticas sociales mediadas."
+    },
+    {
+      "id": 22,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué significa que una función aparezca primero en el plano interpsicológico?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Que solo se aprende durante el sueño",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que es una reacción cerebral sin contexto",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que se desarrolla inicialmente en interacción con otras personas",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Interpsicológico significa entre personas; se contrasta con intrapsicológico, en el individuo.",
+      "observaciones": "Interpsicológico significa entre personas; se contrasta con intrapsicológico, en el individuo."
+    },
+    {
+      "id": 23,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cómo se denomina la transformación de actividad social en una capacidad psicológica propia?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Internalización",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Desensibilización",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Memorización mecánica",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La internalización implica reorganizar funciones inicialmente mediadas en la relación con otros.",
+      "observaciones": "La internalización implica reorganizar funciones inicialmente mediadas en la relación con otros."
+    },
+    {
+      "id": 24,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué es la Zona de Desarrollo Próximo (ZDP)?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El límite fijo de inteligencia que una persona no puede superar",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El conjunto de conductas reflejas presentes al nacer",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La diferencia entre lo que se hace solo y lo alcanzable con orientación adecuada",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La ZDP pone en relación nivel de desempeño independiente y potencial de desempeño asistido.",
+      "observaciones": "La ZDP pone en relación nivel de desempeño independiente y potencial de desempeño asistido."
+    },
+    {
+      "id": 25,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una alumna resuelve sola sumas y con ayuda comienza a resolver problemas verbales. ¿Qué revela el apoyo?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Su nivel de desarrollo potencial para esa tarea",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que su nivel real ya coincide siempre con el potencial",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que la interacción social es innecesaria",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La ayuda permite observar capacidades emergentes que la ejecución independiente no muestra.",
+      "observaciones": "La ayuda permite observar capacidades emergentes que la ejecución independiente no muestra."
+    },
+    {
+      "id": 26,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál es un ejemplo de signo mediador?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Lenguaje utilizado para organizar una tarea",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Martillo empleado para golpear un clavo",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Una mesa como objeto de almacenamiento",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Los signos, como palabras y símbolos, regulan actividad mental; herramientas materiales intervienen sobre objetos.",
+      "observaciones": "Los signos, como palabras y símbolos, regulan actividad mental; herramientas materiales intervienen sobre objetos."
+    },
+    {
+      "id": 27,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un niño verbaliza “primero hago esto, luego aquello” al resolver un ejercicio. Se observa...",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "únicamente un reflejo involuntario",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "habla privada como recurso de autorregulación",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "necesariamente una incapacidad de aprendizaje",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El habla privada es una etapa o forma de regulación vinculada al uso social del lenguaje.",
+      "observaciones": "El habla privada es una etapa o forma de regulación vinculada al uso social del lenguaje."
+    },
+    {
+      "id": 28,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Quién fue colaborador de Vygotsky y continuó trabajos sobre funciones psicológicas y cerebro?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Abraham Maslow",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Alexander Luria",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "David Bueno i Torrens",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Luria fue colaborador de Vygotsky y figura central en la neuropsicología.",
+      "observaciones": "Luria fue colaborador de Vygotsky y figura central en la neuropsicología."
+    },
+    {
+      "id": 29,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Quién desarrolló posteriormente la teoría de la actividad, vinculado a la tradición de Vygotsky?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Alexei Leontiev",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Carl Rogers",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "David Ausubel",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Leontiev elaboró la teoría de la actividad, destacando la práctica y la acción social.",
+      "observaciones": "Leontiev elaboró la teoría de la actividad, destacando la práctica y la acción social."
+    },
+    {
+      "id": 30,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué elemento resulta indispensable en la perspectiva sociocultural del aprendizaje?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La eliminación de toda forma de comunicación",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La mediación y participación en prácticas sociales culturalmente situadas",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La independencia absoluta desde el primer intento",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El aprendizaje y desarrollo se vinculan con lenguaje, cultura, interacción y guía.",
+      "observaciones": "El aprendizaje y desarrollo se vinculan con lenguaje, cultura, interacción y guía."
+    },
+    {
+      "id": 31,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Quiénes desarrollaron el concepto de andamiaje en un trabajo de 1976?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Piaget, Ausubel y Freud",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Wood, Bruner y Ross",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Maslow, Rogers y Allport",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El artículo The Role of Tutoring in Problem Solving (1976) corresponde a David Wood, Jerome Bruner y Gail Ross; es distinto de la formulación original de ZDP.",
+      "observaciones": "El artículo The Role of Tutoring in Problem Solving (1976) corresponde a David Wood, Jerome Bruner y Gail Ross; es distinto de la formulación original de ZDP."
+    },
+    {
+      "id": 32,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál situación describe andamiaje adecuado?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Ofrecer pistas y retirarlas conforme el alumno logra autonomía",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Resolverle la tarea al alumno de forma permanente",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Negar cualquier ayuda cuando la tarea es nueva",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El andamiaje es temporal y adaptativo; su meta es independencia progresiva.",
+      "observaciones": "El andamiaje es temporal y adaptativo; su meta es independencia progresiva."
+    },
+    {
+      "id": 33,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "En una actividad de tutoría entre pares, el estudiante más experimentado debería...",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "orientar y preguntar sin sustituir la actuación del otro",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "evaluar exclusivamente con una calificación final",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "dar todas las respuestas para ahorrar tiempo",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La tutoría busca colaboración y mejora gradual, no delegación del trabajo.",
+      "observaciones": "La tutoría busca colaboración y mejora gradual, no delegación del trabajo."
+    },
+    {
+      "id": 34,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué mide principalmente una evaluación dinámica?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Únicamente la rapidez para responder",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Solo lo aprendido de memoria antes de cualquier ayuda",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Cómo cambia el desempeño cuando se ofrece mediación",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La evaluación dinámica examina la respuesta al apoyo y el potencial de aprendizaje.",
+      "observaciones": "La evaluación dinámica examina la respuesta al apoyo y el potencial de aprendizaje."
+    },
+    {
+      "id": 35,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un docente ajusta las pistas según los errores de cada alumno. ¿Qué enfoque ejemplifica?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Evaluación y enseñanza sensibles a la ZDP",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Clasificación fija de inteligencia",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Evaluación descontextualizada",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El apoyo graduado permite valorar qué necesita el estudiante para avanzar.",
+      "observaciones": "El apoyo graduado permite valorar qué necesita el estudiante para avanzar."
+    },
+    {
+      "id": 36,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál instrumento conserva evidencias del progreso durante varias actividades?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Portafolio de evidencias",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Una sola nota numérica sin comentarios",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Un listado de asistencia aislado",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El portafolio reúne producciones que permiten apreciar cambio y reflexión a lo largo del proceso.",
+      "observaciones": "El portafolio reúne producciones que permiten apreciar cambio y reflexión a lo largo del proceso."
+    },
+    {
+      "id": 37,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Cuando el estudiante juzga su trabajo a partir de criterios explícitos realiza...",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "examen de un tercero sin intervención propia",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "autoevaluación",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "coevaluación",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Autoevaluación significa valorar el propio desempeño con base en criterios.",
+      "observaciones": "Autoevaluación significa valorar el propio desempeño con base en criterios."
+    },
+    {
+      "id": 38,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Cuando integrantes de un grupo valoran recíprocamente sus trabajos realizan...",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "memorización asociativa",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "coevaluación",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "únicamente heteroevaluación",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La coevaluación se realiza entre pares y puede mejorar la reflexión y colaboración.",
+      "observaciones": "La coevaluación se realiza entre pares y puede mejorar la reflexión y colaboración."
+    },
+    {
+      "id": 39,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué rasgo distingue una evaluación formativa?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Evita comunicar criterios o retroalimentación",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Utiliza evidencias para mejorar la enseñanza mientras el aprendizaje ocurre",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Se limita a asignar una calificación irreversible al final",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La evaluación formativa informa los siguientes pasos de aprendizaje y enseñanza.",
+      "observaciones": "La evaluación formativa informa los siguientes pasos de aprendizaje y enseñanza."
+    },
+    {
+      "id": 40,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué muestra mejor la autonomía lograda tras una mediación exitosa?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Repetir una explicación sin poder aplicarla",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Solicitar que otra persona dé siempre la respuesta",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Resolver una tarea semejante sin pistas",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El propósito del apoyo ajustado es transferir gradualmente el control al aprendiz.",
+      "observaciones": "El propósito del apoyo ajustado es transferir gradualmente el control al aprendiz."
+    },
+    {
+      "id": 41,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Por qué se denomina tercera fuerza a la psicología humanista?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Porque solo estudia a tres tipos de estudiantes",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Porque surgió como alternativa frente a enfoques dominantes como el conductismo y el psicoanálisis",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Porque fue la tercera etapa del desarrollo cognitivo de Piaget",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El humanismo enfatiza experiencia, libertad, capacidad de crecimiento y sentido de la vida.",
+      "observaciones": "El humanismo enfatiza experiencia, libertad, capacidad de crecimiento y sentido de la vida."
+    },
+    {
+      "id": 42,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál de los siguientes autores formuló una jerarquía de necesidades humanas?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Jerome Bruner",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Abraham Maslow",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Lev Vygotsky",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Maslow propuso una organización de necesidades para estudiar motivación y autorrealización.",
+      "observaciones": "Maslow propuso una organización de necesidades para estudiar motivación y autorrealización."
+    },
+    {
+      "id": 43,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál orden corresponde al esquema clásico de necesidades de Maslow?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Autorrealización, pertenencia, seguridad, estima y fisiológicas",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Fisiológicas, seguridad, pertenencia, estima y autorrealización",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Estima, seguridad, autorrealización, fisiológicas y pertenencia",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Los cinco niveles clásicos se presentan así, aunque el orden no debe interpretarse como requisito absoluto.",
+      "observaciones": "Los cinco niveles clásicos se presentan así, aunque el orden no debe interpretarse como requisito absoluto."
+    },
+    {
+      "id": 44,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál es una precisión necesaria sobre la jerarquía de Maslow?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Sus necesidades pueden coexistir y el esquema no es una secuencia rígida para todas las personas",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Las necesidades sociales no influyen en la motivación",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La autorrealización solo ocurre cuando todas las demás necesidades están completas al 100 %",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El modelo es una propuesta teórica orientativa; no establece una regla invariable.",
+      "observaciones": "El modelo es una propuesta teórica orientativa; no establece una regla invariable."
+    },
+    {
+      "id": 45,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué psicólogo desarrolló la terapia centrada en la persona?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Jean Piaget",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Gordon Allport",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Carl Rogers",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Rogers destacó empatía, aceptación positiva incondicional y congruencia.",
+      "observaciones": "Rogers destacó empatía, aceptación positiva incondicional y congruencia."
+    },
+    {
+      "id": 46,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una profesora escucha con respeto sin ridiculizar errores y demuestra coherencia. ¿Qué enfoque refleja?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Exclusivamente acomodación piagetiana",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Condiciones facilitadoras propuestas por Rogers",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Refuerzo mecánico sin atención a la persona",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La empatía, aceptación y autenticidad son condiciones claves en la tradición rogeriana.",
+      "observaciones": "La empatía, aceptación y autenticidad son condiciones claves en la tradición rogeriana."
+    },
+    {
+      "id": 47,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Con qué autor se vincula la terapia Gestalt y el énfasis en “aquí y ahora”?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Alexander Luria",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "David Ausubel",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Fritz Perls",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Perls es una figura principal de la terapia Gestalt, centrada en conciencia y experiencia presente.",
+      "observaciones": "Perls es una figura principal de la terapia Gestalt, centrada en conciencia y experiencia presente."
+    },
+    {
+      "id": 48,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué estudió principalmente Gordon Allport?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Las etapas sensoriomotoras de Piaget",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El funcionamiento de la memoria de trabajo exclusivamente",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Los rasgos y diferencias de personalidad",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Allport distinguió rasgos cardinales, centrales y secundarios.",
+      "observaciones": "Allport distinguió rasgos cardinales, centrales y secundarios."
+    },
+    {
+      "id": 49,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál enunciado describe mejor la autorrealización?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Evitar todo aprendizaje desafiante",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Obtener necesariamente el salario más alto",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Desarrollar posibilidades personales con sentido y congruencia",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La autorrealización se asocia al crecimiento de las capacidades y proyectos de la persona.",
+      "observaciones": "La autorrealización se asocia al crecimiento de las capacidades y proyectos de la persona."
+    },
+    {
+      "id": 50,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué influencias filosóficas aparecen en los apuntes del humanismo?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Fenomenología y existencialismo",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Solo física clásica y geometría",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Únicamente conductismo experimental",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El material vincula el enfoque con la fenomenología y el existencialismo, entre otras influencias.",
+      "observaciones": "El material vincula el enfoque con la fenomenología y el existencialismo, entre otras influencias."
+    },
+    {
+      "id": 51,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué considera principalmente una educación humanista?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Únicamente la memorización inmediata de contenidos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Solo resultados medibles sin considerar contexto",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La persona integral: necesidades, emociones, proyectos y capacidad de decidir",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La educación humanista promueve desarrollo integral y una relación educativa respetuosa.",
+      "observaciones": "La educación humanista promueve desarrollo integral y una relación educativa respetuosa."
+    },
+    {
+      "id": 52,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál tarea corresponde mejor al docente facilitador?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Ofrecer recursos y apoyo, escuchar y mantener criterios de aprendizaje claros",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Imponer todas las decisiones sin diálogo",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Retirar cualquier orientación, incluso cuando el alumno la necesita",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Facilitar implica acompañamiento y diseño de condiciones educativas, no ausencia de enseñanza.",
+      "observaciones": "Facilitar implica acompañamiento y diseño de condiciones educativas, no ausencia de enseñanza."
+    },
+    {
+      "id": 53,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué estudiante ejerce mayor autonomía desde una perspectiva humanista?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El que espera siempre instrucciones exactas para cada paso",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El que organiza metas, decide estrategias y reflexiona sobre avances",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El que nunca pregunta por miedo a equivocarse",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Se promueve responsabilidad personal, elección informada y reflexión.",
+      "observaciones": "Se promueve responsabilidad personal, elección informada y reflexión."
+    },
+    {
+      "id": 54,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué es un contrato de aprendizaje?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Un texto legal para eliminar la participación escolar",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Una sanción disciplinaria que prohíbe corregir errores",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Un acuerdo sobre objetivos, tareas, tiempos y criterios entre docente y estudiante",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Los contratos favorecen el seguimiento de responsabilidades y la autonomía.",
+      "observaciones": "Los contratos favorecen el seguimiento de responsabilidades y la autonomía."
+    },
+    {
+      "id": 55,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué busca el modelo humanista de autoconcepto?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Sustituir todos los conocimientos académicos por elogios",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Comparar permanentemente al alumno con una clasificación fija",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Fortalecer el conocimiento y la valoración realista de uno mismo",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El autoconcepto implica reconocer identidad, capacidades y aspectos por desarrollar.",
+      "observaciones": "El autoconcepto implica reconocer identidad, capacidades y aspectos por desarrollar."
+    },
+    {
+      "id": 56,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué enfoque educativo favorece el trabajo grupal y la comprensión del otro?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Modelo de respuesta refleja",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Modelo de sensibilidad y orientación grupal",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Modelo de reducción de ayuda por etapas de Piaget",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El material describe una orientación humanista centrada en relaciones y convivencia.",
+      "observaciones": "El material describe una orientación humanista centrada en relaciones y convivencia."
+    },
+    {
+      "id": 57,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué estrategia humanista implica ensayar puntos de vista distintos?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Suspensión de toda participación",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Repetición literal sin contexto",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Juego de roles",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Representar papeles puede promover empatía, reflexión y toma de decisiones.",
+      "observaciones": "Representar papeles puede promover empatía, reflexión y toma de decisiones."
+    },
+    {
+      "id": 58,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué caracteriza la evaluación humanista?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Se limita a un examen de velocidad",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prescinde siempre de cualquier criterio verificable",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Incluye reflexión y autoevaluación junto con evidencias y criterios de logro",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El material propone autoevaluación, contratos de aprendizaje y valoración del progreso.",
+      "observaciones": "El material propone autoevaluación, contratos de aprendizaje y valoración del progreso."
+    },
+    {
+      "id": 59,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué elemento comparten humanismo y constructivismo?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Considerar que las emociones no influyen",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Reconocer al estudiante como agente activo del aprendizaje",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Negar todo papel a los conocimientos previos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Ambos pueden privilegiar participación activa, aunque sus énfasis teóricos son distintos.",
+      "observaciones": "Ambos pueden privilegiar participación activa, aunque sus énfasis teóricos son distintos."
+    },
+    {
+      "id": 60,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál afirmación diferencia mejor al humanismo del constructivismo?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Humanismo enfatiza dignidad y desarrollo integral; constructivismo, construcción del conocimiento",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Humanismo solo se interesa en neuronas; constructivismo solo en enfermedades",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Ambos son teorías idénticas sin diferencias conceptuales",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Aunque coinciden pedagógicamente, cada tradición prioriza preguntas diferentes.",
+      "observaciones": "Aunque coinciden pedagógicamente, cada tradición prioriza preguntas diferentes."
+    },
+    {
+      "id": 61,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué disciplinas dialogan principalmente en la neuroeducación?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Solo neurología clínica sin investigación pedagógica",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Neurociencia, psicología cognitiva y educación",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Únicamente historia política y literatura",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La neuroeducación busca integrar evidencias sobre procesos cerebrales, cognitivos y educativos.",
+      "observaciones": "La neuroeducación busca integrar evidencias sobre procesos cerebrales, cognitivos y educativos."
+    },
+    {
+      "id": 62,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué es la neuroplasticidad?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Proceso por el que el cerebro deja de cambiar después de la infancia",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Prueba de que un método educativo funcionará para cualquier alumno",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Capacidad del sistema nervioso para modificar su organización o funcionamiento",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La experiencia y el aprendizaje pueden asociarse con cambios cerebrales durante la vida.",
+      "observaciones": "La experiencia y el aprendizaje pueden asociarse con cambios cerebrales durante la vida."
+    },
+    {
+      "id": 63,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál afirmación es más prudente sobre imágenes del cerebro y enseñanza?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Las observaciones pedagógicas carecen de importancia frente a neuroimágenes",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Un cambio neural no demuestra por sí solo que una estrategia didáctica mejora resultados",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Toda imagen cerebral indica el mejor método para una clase",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Una intervención requiere validación educativa y medidas de aprendizaje, no solo correlatos cerebrales.",
+      "observaciones": "Una intervención requiere validación educativa y medidas de aprendizaje, no solo correlatos cerebrales."
+    },
+    {
+      "id": 64,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué función cumple la atención en el aprendizaje?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Ayuda a seleccionar información relevante ante recursos cognitivos limitados",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Permite atender de manera ilimitada a todos los estímulos",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Elimina la necesidad de organizar contenidos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La atención es selectiva y la sobrecarga puede perjudicar comprensión y retención.",
+      "observaciones": "La atención es selectiva y la sobrecarga puede perjudicar comprensión y retención."
+    },
+    {
+      "id": 65,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué estrategia se relaciona de manera más directa con consolidar y recordar?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Recuperar conocimientos periódicamente y distribuir la práctica",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Releer indefinidamente sin comprobar lo recordado",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Estudiar todo el contenido una sola vez sin pausas",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La práctica de recuperación y el estudio espaciado tienen respaldo en ciencia del aprendizaje.",
+      "observaciones": "La práctica de recuperación y el estudio espaciado tienen respaldo en ciencia del aprendizaje."
+    },
+    {
+      "id": 66,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cómo se relacionan emociones y cognición?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Interactúan en procesos como atención, memoria y motivación",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Las emociones siempre impiden aprender",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Las emociones no influyen nunca en ninguna decisión",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Las emociones pueden facilitar u obstaculizar según intensidad, tarea y contexto.",
+      "observaciones": "Las emociones pueden facilitar u obstaculizar según intensidad, tarea y contexto."
+    },
+    {
+      "id": 67,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué autor es conocido por divulgar la relación entre emoción, cerebro y educación en Neuroeducación?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Gordon Allport",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Fritz Perls",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Francisco Mora",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Francisco Mora Teruel destaca emoción, atención y curiosidad al divulgar neuroeducación.",
+      "observaciones": "Francisco Mora Teruel destaca emoción, atención y curiosidad al divulgar neuroeducación."
+    },
+    {
+      "id": 68,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Quién escribió Neurociencia para educadores según el material?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Jean Piaget",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Carl Rogers",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "David Bueno i Torrens",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El material atribuye la obra de divulgación educativa a David Bueno i Torrens.",
+      "observaciones": "El material atribuye la obra de divulgación educativa a David Bueno i Torrens."
+    },
+    {
+      "id": 69,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué son funciones ejecutivas?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Reflejos musculares sin regulación voluntaria",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Únicamente los cinco sentidos tradicionales",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Procesos de control, planificación, inhibición y flexibilidad mental",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Las funciones ejecutivas coordinan la conducta dirigida a objetivos.",
+      "observaciones": "Las funciones ejecutivas coordinan la conducta dirigida a objetivos."
+    },
+    {
+      "id": 70,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál situación ilustra una carga excesiva para la atención?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Dividir un procedimiento en pasos y revisar comprensión",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Conectar una idea nueva con un ejemplo sencillo",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Presentar muchos conceptos simultáneos sin organización ni pausa",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La sobrecarga complica seleccionar y procesar información significativa.",
+      "observaciones": "La sobrecarga complica seleccionar y procesar información significativa."
+    },
+    {
+      "id": 71,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un grupo debe investigar por qué disminuye la participación y proponer soluciones fundamentadas. ¿Qué estrategia predomina?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Aprendizaje basado en problemas",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Condicionamiento reflejo",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Clasificación de rasgos cardinales",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "ABP plantea un problema que exige investigar, analizar y justificar respuestas.",
+      "observaciones": "ABP plantea un problema que exige investigar, analizar y justificar respuestas."
+    },
+    {
+      "id": 72,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una clase diseña y construye un huerto durante varias semanas. ¿Qué estrategia es más adecuada?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Exposición unidireccional sin participación",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Solo prueba de reconocimiento",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Aprendizaje basado en proyectos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El aprendizaje por proyectos integra distintos saberes para producir un resultado en un periodo.",
+      "observaciones": "El aprendizaje por proyectos integra distintos saberes para producir un resultado en un periodo."
+    },
+    {
+      "id": 73,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una maestra pregunta qué saben sus alumnos antes de comenzar un tema. ¿Qué activa?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El retiro del andamiaje",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Conocimientos previos",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La autorrealización de manera automática",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Las ideas previas proporcionan anclajes para comprender y reorganizar nueva información.",
+      "observaciones": "Las ideas previas proporcionan anclajes para comprender y reorganizar nueva información."
+    },
+    {
+      "id": 74,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Para evaluar si un alumno puede aprender con ayuda, ¿qué conviene observar?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El tipo de letra que utiliza",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Su desempeño antes, durante y después de la orientación",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Solamente la calificación inicial sin mediación",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La evaluación dinámica detecta qué apoyos hacen posible un nuevo nivel de desempeño.",
+      "observaciones": "La evaluación dinámica detecta qué apoyos hacen posible un nuevo nivel de desempeño."
+    },
+    {
+      "id": 75,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "En un grupo existen ritmos y necesidades variados. ¿Cuál decisión es más defendible?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Asignar una categoría fija visual, auditiva o kinestésica a cada persona",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Usar apoyos flexibles y comprobar su efecto en el aprendizaje",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Aplicar el mismo apoyo sin evaluar si resulta útil",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La adaptación debe responder a necesidades observables, no a supuestos estilos fijos sin evidencia sólida.",
+      "observaciones": "La adaptación debe responder a necesidades observables, no a supuestos estilos fijos sin evidencia sólida."
+    },
+    {
+      "id": 76,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué idea sobre “estilos de aprendizaje” debe evitarse?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Que el contexto y las necesidades pueden influir en la enseñanza",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que variar representaciones según el contenido puede ser útil",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que enseñar en la modalidad preferida siempre mejora automáticamente el rendimiento",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "No hay sustento robusto para la hipótesis de emparejar a cada alumno con un supuesto estilo fijo.",
+      "observaciones": "No hay sustento robusto para la hipótesis de emparejar a cada alumno con un supuesto estilo fijo."
+    },
+    {
+      "id": 77,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué hace útil una pausa activa en ciertas clases?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Garantiza que todos recuerden cualquier contenido sin practicar",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Sustituye la necesidad de comprender y evaluar",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Permite introducir movimiento y regular fatiga o atención",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Una pausa puede ayudar a gestionar la sesión, pero no es un tratamiento universal.",
+      "observaciones": "Una pausa puede ayudar a gestionar la sesión, pero no es un tratamiento universal."
+    },
+    {
+      "id": 78,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál ejemplo de retroalimentación respeta el enfoque humanista y la evaluación formativa?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Ocultar las pautas de evaluación hasta el final",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Identificar un acierto y explicar cómo mejorar sin ridiculizar",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Atribuir el error a falta de valor personal",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La corrección clara y respetuosa favorece seguridad y progreso.",
+      "observaciones": "La corrección clara y respetuosa favorece seguridad y progreso."
+    },
+    {
+      "id": 79,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un estudiante tiene una pregunta real, crea hipótesis, experimenta y contrasta resultados. ¿Qué combinación describe mejor el caso?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Memorización mecánica obligatoria",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Desarrollo explicado solo por herencia biológica",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Aprendizaje activo y construcción de conocimientos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La indagación activa conecta experiencias y revisión de ideas, tal como propone el enfoque constructivista.",
+      "observaciones": "La indagación activa conecta experiencias y revisión de ideas, tal como propone el enfoque constructivista."
+    },
+    {
+      "id": 80,
+      "materia": "Psicología",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué criterio conviene aplicar antes de elegir una técnica de enseñanza “basada en el cerebro”?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Suponer que por ser novedosa funcionará con toda la clase",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Evaluar su fundamento científico y sus resultados educativos observables",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Usarla únicamente por tener nombres de zonas cerebrales",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La evidencia de aula y la investigación rigurosa son necesarias para justificar una propuesta neuroeducativa.",
+      "observaciones": "La evidencia de aula y la investigación rigurosa son necesarias para justificar una propuesta neuroeducativa."
+    }
+  ]
+}
