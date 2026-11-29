@@ -1,0 +1,4018 @@
+{
+  "nombre": "Simulador 2 UAEH Administración EXANI-II (sin inglés)",
+  "nivel": "Universidad",
+  "institucion": "UAEH",
+  "version": "1.0",
+  "configuracion": {
+    "duracion_minutos": 270,
+    "contador_permitido": true,
+    "contador_activo_por_defecto": false,
+    "cerrar_automaticamente": true,
+    "permitir_revision": true,
+    "mostrar_resultados_por_materia": true
+  },
+  "preguntas": [
+    {
+      "id": 1,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "En una fábrica se modifican las pausas y se observa que el rendimiento mejora cuando los empleados se sienten escuchados. ¿Qué escuela explica mejor el hallazgo?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Administración científica",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Relaciones humanas",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Burocracia",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El enfoque de relaciones humanas destaca la influencia de los grupos y la atención al trabajador sobre su desempeño.",
+      "observaciones": "Subárea: Fundamentos | Tema: Enfoques de la administración | Dificultad orientativa: Media"
+    },
+    {
+      "id": 2,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una cadena adapta sus reglas de supervisión según el tamaño y la incertidumbre de cada sucursal. ¿Qué enfoque sostiene que no existe una única manera óptima de administrar?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Contingencias",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Clásico",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Burocrático",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La teoría de contingencias ajusta la administración a las condiciones particulares de la organización.",
+      "observaciones": "Subárea: Fundamentos | Tema: Enfoques de la administración | Dificultad orientativa: Media"
+    },
+    {
+      "id": 3,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué propuesta se asocia con Henri Fayol?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Estudiar las funciones administrativas y los principios generales de dirección",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Explicar la motivación solo mediante relaciones informales",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Medir exclusivamente los movimientos de cada obrero",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Fayol estudió las funciones y principios generales de la administración, no exclusivamente las tareas operativas.",
+      "observaciones": "Subárea: Fundamentos | Tema: Enfoques de la administración | Dificultad orientativa: Media"
+    },
+    {
+      "id": 4,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una asociación ofrece asesoría jurídica gratuita y reinvierte sus ingresos en ampliar el servicio. ¿Cómo se clasifica por su finalidad?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Industrial",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Lucrativa",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "No lucrativa",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Su finalidad es social y los excedentes se destinan al objeto de la asociación.",
+      "observaciones": "Subárea: Fundamentos | Tema: Clasificación de las organizaciones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 5,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una compañía compra cacao y lo transforma en chocolate para venderlo. ¿A qué sector pertenece principalmente?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Terciario",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Primario",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Secundario",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La transformación de materias primas corresponde al sector secundario.",
+      "observaciones": "Subárea: Fundamentos | Tema: Clasificación de las organizaciones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 6,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una editorial analiza qué lectores comprarían una colección y define su precio y promoción. ¿Qué área realiza estas tareas?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Recursos humanos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Mercadotecnia",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Producción",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La mercadotecnia estudia consumidores y define estrategias comerciales.",
+      "observaciones": "Subárea: Fundamentos | Tema: Áreas funcionales | Dificultad orientativa: Media"
+    },
+    {
+      "id": 7,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué área debe calcular el costo de obtener capital y evaluar la capacidad de pagar deudas?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Producción",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Finanzas",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Mercadotecnia",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Finanzas evalúa el financiamiento y la solvencia de la empresa.",
+      "observaciones": "Subárea: Fundamentos | Tema: Áreas funcionales | Dificultad orientativa: Media"
+    },
+    {
+      "id": 8,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un hospital privado necesita definir perfiles de puestos y seleccionar candidatos. ¿Qué área coordina la actividad?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Recursos humanos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Mercadotecnia",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Finanzas",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La gestión de personal incluye descripción de puestos, reclutamiento y selección.",
+      "observaciones": "Subárea: Fundamentos | Tema: Áreas funcionales | Dificultad orientativa: Media"
+    },
+    {
+      "id": 9,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una emprendedora construye una versión sencilla de una aplicación para probar si los usuarios encuentran útil su servicio. ¿Qué propósito tiene esta acción?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Garantizar utilidades antes de vender",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Reducir incertidumbre sobre la propuesta de valor",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Establecer la jerarquía definitiva de la empresa",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Un prototipo permite probar hipótesis del negocio antes de comprometer más recursos.",
+      "observaciones": "Subárea: Fundamentos | Tema: Emprendimiento | Dificultad orientativa: Media"
+    },
+    {
+      "id": 10,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un empleado propone y desarrolla un servicio nuevo con recursos de la compañía para la que trabaja. ¿Qué concepto describe la iniciativa?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Franquicia",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Intraemprendimiento",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Liquidación empresarial",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El intraemprendimiento consiste en impulsar iniciativas innovadoras dentro de una organización existente.",
+      "observaciones": "Subárea: Fundamentos | Tema: Emprendimiento | Dificultad orientativa: Media"
+    },
+    {
+      "id": 11,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una empresa anticipa una posible escasez de insumos y prepara una alternativa de abastecimiento. ¿Qué función administrativa realiza?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Control posterior",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Planeación",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Dirección",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Anticipar escenarios y decidir acciones futuras corresponde a la planeación.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Planeación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 12,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "El enunciado «Proporcionamos alimentos nutritivos y accesibles a estudiantes» describe principalmente la ...",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "misión",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "política de vacaciones",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "visión",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La misión expresa la razón de ser y actividad presente de la organización.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Planeación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 13,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "En un análisis FODA, la aparición de un subsidio público para adquirir maquinaria constituye una ...",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "oportunidad",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "debilidad",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "fortaleza",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Es un factor favorable externo, por lo que constituye una oportunidad.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Planeación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 14,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál instrumento permite programar fechas de inicio y fin de varias actividades de un proyecto?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Organigrama",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Estado de resultados",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Gráfica de Gantt",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La gráfica de Gantt representa actividades a lo largo del tiempo.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Planeación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 15,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una compañía tiene divisiones independientes para clientes empresariales y consumidores particulares. ¿Qué criterio de agrupación utiliza?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Por territorio",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Por clientes",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Por funciones",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La división se establece según el tipo de usuario atendido.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Organización | Dificultad orientativa: Media"
+    },
+    {
+      "id": 16,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una empresa establece quién puede autorizar compras y a quién debe informar cada responsable. ¿Qué elemento organizativo formaliza?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Motivación intrínseca",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Pronóstico de ventas",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Jerarquía de autoridad",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La jerarquía establece relaciones de autoridad y subordinación.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Organización | Dificultad orientativa: Media"
+    },
+    {
+      "id": 17,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué situación representa descentralización?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Toda compra requiere aprobación del director general",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Los empleados carecen de atribuciones definidas",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Las sucursales pueden decidir promociones locales dentro de reglas generales",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La descentralización distribuye facultades de decisión a niveles inferiores.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Organización | Dificultad orientativa: Media"
+    },
+    {
+      "id": 18,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Para conocer las relaciones formales entre departamentos de una empresa, ¿qué documento resulta más útil?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Organigrama",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Presupuesto de efectivo",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Calendario de producción",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El organigrama muestra puestos, departamentos y relaciones jerárquicas.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Organización | Dificultad orientativa: Media"
+    },
+    {
+      "id": 19,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una jefa reconoce públicamente el desempeño de su equipo y ofrece oportunidades de desarrollo. ¿Qué elemento de dirección aplica?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Auditoría",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Motivación",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Departamentalización",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El reconocimiento y el desarrollo estimulan el compromiso con el trabajo.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Dirección | Dificultad orientativa: Media"
+    },
+    {
+      "id": 20,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "En una emergencia, un jefe decide sin consultar al grupo y comunica instrucciones precisas. ¿Qué estilo predomina?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Autocrático",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Democrático",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Laissez-faire",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El estilo autocrático concentra la decisión en el líder.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Dirección | Dificultad orientativa: Media"
+    },
+    {
+      "id": 21,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un trabajador explica a su jefe que una instrucción no se entendió y este la aclara. ¿Qué elemento del proceso comunicativo permite detectar el problema?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Retroalimentación",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Canal físico",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Emisor inicial",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La retroalimentación informa al emisor sobre la recepción e interpretación del mensaje.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Dirección | Dificultad orientativa: Media"
+    },
+    {
+      "id": 22,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un supervisor mide la temperatura del horno mientras se fabrican piezas y ajusta el equipo de inmediato. ¿Qué tipo de control aplica?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Preliminar",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Posterior",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Concurrente",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El control concurrente ocurre durante la ejecución del proceso.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Control | Dificultad orientativa: Media"
+    },
+    {
+      "id": 23,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Después de cerrar el trimestre, una empresa revisa sus resultados y documenta errores para el siguiente periodo. ¿Qué tipo de control ejerce?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Posterior",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Preventivo",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Concurrente",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La evaluación se hace una vez concluido el periodo.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Control | Dificultad orientativa: Media"
+    },
+    {
+      "id": 24,
+      "materia": "Administración",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Dos sucursales tienen como límite 2 % de pedidos defectuosos. Norte registra 9 de 600 y Sur 14 de 500. ¿Qué decisión se justifica?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Ninguna requiere corrección porque ambas están debajo del límite",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Corregir primero Sur, que supera el límite en 0.8 puntos porcentuales",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Corregir primero Norte, que supera el límite en 1.5 puntos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Norte tiene 1.5 % y Sur 2.8 %. Solo Sur supera el estándar, por 0.8 puntos porcentuales.",
+      "observaciones": "Subárea: Proceso administrativo | Tema: Control | Dificultad orientativa: Alta"
+    },
+    {
+      "id": 25,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Calcula: (-24) ÷ (-6) - 3(5).",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "-11",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "19",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "-19",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La división da 4 y el producto 15; 4 - 15 = -11.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Leyes de los signos | Dificultad orientativa: Media"
+    },
+    {
+      "id": 26,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una cuenta tiene saldo de -$120; recibe $85 y se carga una comisión de $30. ¿Cuál es el saldo final?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "-65 pesos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "35 pesos",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "-5 pesos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "-120 + 85 - 30 = -65.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Leyes de los signos | Dificultad orientativa: Media"
+    },
+    {
+      "id": 27,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Simplifica \\(\\frac{5^{-2}}{5^{-4}}\\).",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "1/25",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "625",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "25",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Al dividir potencias de igual base se restan exponentes: -2 - (-4)=2.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Leyes de los exponentes | Dificultad orientativa: Media"
+    },
+    {
+      "id": 28,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál es el valor de \\((3^2\\cdot 3)^2\\)?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "729",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "243",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "81",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Dentro del paréntesis queda 3³; al elevar al cuadrado resulta 3⁶=729.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Leyes de los exponentes | Dificultad orientativa: Media"
+    },
+    {
+      "id": 29,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Resuelve: 36 ÷ [2(7-4)] + 5.",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "23",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "8",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "11",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Primero 7-4=3; el divisor es 6. Luego 36/6+5=11.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Jerarquía de operaciones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 30,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Calcula \\(\\frac{5}{6}+\\frac{1}{4}-\\frac{2}{3}\\).",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "5/12",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "1/3",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "7/12",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Con denominador 12 se obtiene (10+3-8)/12=5/12.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Jerarquía de operaciones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 31,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Simplifica \\(\\sqrt{98}\\).",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "2√7",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "7√2",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "14√2",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "98=49×2; se extrae √49=7.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Leyes de los exponentes | Dificultad orientativa: Media"
+    },
+    {
+      "id": 32,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Expresa 0.000072 en notación científica.",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "7.2 × 10⁻⁴",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "7.2 × 10⁻⁵",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "72 × 10⁻⁵",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Se desplaza el punto cinco posiciones y el coeficiente debe estar entre 1 y 10.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Leyes de los exponentes | Dificultad orientativa: Media"
+    },
+    {
+      "id": 33,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál es la factorización prima de 252?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "2 × 3³ × 7",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "2² × 3² × 7",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "2³ × 3 × 7",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "252=4×63=2²×3²×7.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Múltiplos y divisores | Dificultad orientativa: Media"
+    },
+    {
+      "id": 34,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Se quieren preparar el mayor número de paquetes idénticos con 48 lápices y 80 plumas, sin sobrantes. ¿Cuántos paquetes pueden hacerse?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "8",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "24",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "16",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El máximo común divisor de 48 y 80 es 16.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Múltiplos y divisores | Dificultad orientativa: Media"
+    },
+    {
+      "id": 35,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un equipo revisa filtros cada 12 días y válvulas cada 20. Si hoy revisó ambos, ¿en cuántos días coincidirán?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "40",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "60",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "120",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El mínimo común múltiplo de 12 y 20 es 60.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Múltiplos y divisores | Dificultad orientativa: Media"
+    },
+    {
+      "id": 36,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué número es divisible entre 4 y 9 pero no entre 5?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "180",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "108",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "126",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "108 es múltiplo de 4 y 9 y no termina en 0 o 5.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Múltiplos y divisores | Dificultad orientativa: Media"
+    },
+    {
+      "id": 37,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Resuelve \\(\\frac{3}{8}\\cdot 32+\\frac{18}{6}\\).",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "21",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "12",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "15",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "3/8 de 32 es 12 y 18/6 es 3; suman 15.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Jerarquía de operaciones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 38,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Calcula 2.5(1.2) + 0.9 ÷ 0.3.",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "3.3",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "6",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "13",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Los productos y divisiones dan 3 y 3; la suma es 6.",
+      "observaciones": "Subárea: Principios de números reales | Tema: Jerarquía de operaciones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 39,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una receta para 8 personas requiere 600 g de arroz. ¿Cuánto se necesita para 14 personas?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "840 g",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "1050 g",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "1200 g",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Cada persona requiere 75 g; 14×75=1050 g.",
+      "observaciones": "Subárea: Problemas con números racionales | Tema: Razones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 40,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un plano representa 12 metros con 3 cm. ¿Cuántos metros representan 7.5 cm?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "30",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "22.5",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "18",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Cada centímetro representa 4 m; 7.5×4=30.",
+      "observaciones": "Subárea: Problemas con números racionales | Tema: Razones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 41,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una tienda aumenta un precio 25 % y luego desea volver exactamente al precio inicial. ¿Qué descuento debe aplicar al nuevo precio?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "25 %",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "20 %",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "15 %",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Si el precio inicial es P, el nuevo es 1.25P. Reducirlo en 20 % da 1.25P×0.8=P.",
+      "observaciones": "Subárea: Problemas con números racionales | Tema: Variaciones | Dificultad orientativa: Alta"
+    },
+    {
+      "id": 42,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "En un grupo la razón de estudiantes que usan lentes a quienes no los usan es 3:7. Si hay 40 estudiantes, ¿cuántos usan lentes?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "17",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "28",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "12",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Diez partes representan 40; tres partes representan 12.",
+      "observaciones": "Subárea: Problemas con números racionales | Tema: Razones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 43,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una deuda de $9 000 genera interés simple de 2 % mensual durante 5 meses. ¿Cuál es el monto total?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "$900",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "$9 900",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "$10 800",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El interés es 9000×0.02×5=900; el monto es 9900.",
+      "observaciones": "Subárea: Problemas con números racionales | Tema: Variaciones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 44,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una sucesión aritmética tiene quinto término 23 y diferencia 5. ¿Cuál es el primero?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "8",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "-2",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "3",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Se retroceden cuatro diferencias: 23-20=3.",
+      "observaciones": "Subárea: Problemas con números racionales | Tema: Variaciones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 45,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una colonia de bacterias se duplica cada hora. Si inicialmente hay 12, ¿cuántas habrá tras cuatro horas?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "192",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "96",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "48",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Se producen cuatro duplicaciones: 12×2⁴=192.",
+      "observaciones": "Subárea: Problemas con números racionales | Tema: Variaciones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 46,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Cuatro bombas iguales vacían un tanque en 9 horas. ¿Cuánto tardarán seis bombas iguales?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "4 horas",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "6 horas",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "13.5 horas",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El trabajo equivale a 36 bomba-horas; 36/6=6.",
+      "observaciones": "Subárea: Problemas con números racionales | Tema: Razones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 47,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una mercancía de $560 baja a $476. ¿Qué porcentaje de descuento recibió?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "15 %",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "18 %",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "12 %",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La diferencia es 84; 84/560=0.15.",
+      "observaciones": "Subárea: Problemas con números racionales | Tema: Variaciones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 48,
+      "materia": "Aritmética",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un vehículo consume 8 L cada 100 km. ¿Cuántos kilómetros recorre con 28 L al mismo rendimiento?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "280",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "224",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "350",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Cada litro permite recorrer 12.5 km; 28×12.5=350.",
+      "observaciones": "Subárea: Problemas con números racionales | Tema: Razones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 49,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente texto de divulgación (caso hipotético):\n\nEn una red de transporte urbano, el polvo suspendido en los andenes puede proceder tanto de la calle como del desgaste de los equipos. Un grupo de investigadores decidió estudiar si sustituir el barrido en seco por la limpieza húmeda modificaría la concentración de partículas. Seleccionó doce estaciones con afluencia semejante: seis continuaron con el método habitual y seis adoptaron el nuevo procedimiento. Durante ocho semanas se registraron las concentraciones de partículas y el número de pasajeros en distintos momentos del día. Las estaciones que emplearon limpieza húmeda mostraron una reducción promedio del 14 % respecto de sus mediciones iniciales, mientras que las demás apenas cambiaron. Sin embargo, la frecuencia de apertura de puertas y las condiciones de ventilación no fueron idénticas en todos los lugares. Tampoco se recogieron datos clínicos de los pasajeros, de modo que no es posible afirmar que su salud haya mejorado. Los investigadores sugieren continuar evaluando el procedimiento con un diseño que controle mejor las diferencias entre estaciones. Por ahora, la limpieza húmeda puede considerarse un complemento de la ventilación y del mantenimiento, no un sustituto de estas medidas.\n\n¿Cuántas estaciones participaron en la comparación?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Seis",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Dieciocho",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Doce",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El estudio incluyó doce estaciones, repartidas en dos grupos de seis.",
+      "observaciones": "Subárea: Ámbito de estudio | Tema: Identificación de información | Dificultad orientativa: Media"
+    },
+    {
+      "id": 50,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente texto de divulgación (caso hipotético):\n\nEn una red de transporte urbano, el polvo suspendido en los andenes puede proceder tanto de la calle como del desgaste de los equipos. Un grupo de investigadores decidió estudiar si sustituir el barrido en seco por la limpieza húmeda modificaría la concentración de partículas. Seleccionó doce estaciones con afluencia semejante: seis continuaron con el método habitual y seis adoptaron el nuevo procedimiento. Durante ocho semanas se registraron las concentraciones de partículas y el número de pasajeros en distintos momentos del día. Las estaciones que emplearon limpieza húmeda mostraron una reducción promedio del 14 % respecto de sus mediciones iniciales, mientras que las demás apenas cambiaron. Sin embargo, la frecuencia de apertura de puertas y las condiciones de ventilación no fueron idénticas en todos los lugares. Tampoco se recogieron datos clínicos de los pasajeros, de modo que no es posible afirmar que su salud haya mejorado. Los investigadores sugieren continuar evaluando el procedimiento con un diseño que controle mejor las diferencias entre estaciones. Por ahora, la limpieza húmeda puede considerarse un complemento de la ventilación y del mantenimiento, no un sustituto de estas medidas.\n\n¿Qué indicador no se midió directamente?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El número de pasajeros",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La salud respiratoria de los pasajeros",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La concentración de partículas",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El texto aclara que no se recogieron datos clínicos.",
+      "observaciones": "Subárea: Ámbito de estudio | Tema: Identificación de información | Dificultad orientativa: Media"
+    },
+    {
+      "id": 51,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente texto de divulgación (caso hipotético):\n\nEn una red de transporte urbano, el polvo suspendido en los andenes puede proceder tanto de la calle como del desgaste de los equipos. Un grupo de investigadores decidió estudiar si sustituir el barrido en seco por la limpieza húmeda modificaría la concentración de partículas. Seleccionó doce estaciones con afluencia semejante: seis continuaron con el método habitual y seis adoptaron el nuevo procedimiento. Durante ocho semanas se registraron las concentraciones de partículas y el número de pasajeros en distintos momentos del día. Las estaciones que emplearon limpieza húmeda mostraron una reducción promedio del 14 % respecto de sus mediciones iniciales, mientras que las demás apenas cambiaron. Sin embargo, la frecuencia de apertura de puertas y las condiciones de ventilación no fueron idénticas en todos los lugares. Tampoco se recogieron datos clínicos de los pasajeros, de modo que no es posible afirmar que su salud haya mejorado. Los investigadores sugieren continuar evaluando el procedimiento con un diseño que controle mejor las diferencias entre estaciones. Por ahora, la limpieza húmeda puede considerarse un complemento de la ventilación y del mantenimiento, no un sustituto de estas medidas.\n\n¿Qué conclusión permite el estudio?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La limpieza húmeda parece reducir partículas en las condiciones observadas",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La limpieza húmeda elimina todos los riesgos de salud",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La ventilación no influye en las partículas",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Los resultados sugieren un beneficio limitado al indicador y condiciones estudiados.",
+      "observaciones": "Subárea: Ámbito de estudio | Tema: Interpretación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 52,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente texto de divulgación (caso hipotético):\n\nEn una red de transporte urbano, el polvo suspendido en los andenes puede proceder tanto de la calle como del desgaste de los equipos. Un grupo de investigadores decidió estudiar si sustituir el barrido en seco por la limpieza húmeda modificaría la concentración de partículas. Seleccionó doce estaciones con afluencia semejante: seis continuaron con el método habitual y seis adoptaron el nuevo procedimiento. Durante ocho semanas se registraron las concentraciones de partículas y el número de pasajeros en distintos momentos del día. Las estaciones que emplearon limpieza húmeda mostraron una reducción promedio del 14 % respecto de sus mediciones iniciales, mientras que las demás apenas cambiaron. Sin embargo, la frecuencia de apertura de puertas y las condiciones de ventilación no fueron idénticas en todos los lugares. Tampoco se recogieron datos clínicos de los pasajeros, de modo que no es posible afirmar que su salud haya mejorado. Los investigadores sugieren continuar evaluando el procedimiento con un diseño que controle mejor las diferencias entre estaciones. Por ahora, la limpieza húmeda puede considerarse un complemento de la ventilación y del mantenimiento, no un sustituto de estas medidas.\n\n¿Por qué se menciona la frecuencia de apertura de puertas?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Porque permite conocer la edad de los pasajeros",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Porque demuestra que la limpieza seca es superior",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Porque puede modificar la concentración independientemente de la limpieza",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El intercambio de aire puede afectar el resultado y actuar como variable de confusión.",
+      "observaciones": "Subárea: Ámbito de estudio | Tema: Interpretación | Dificultad orientativa: Alta"
+    },
+    {
+      "id": 53,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente texto de divulgación (caso hipotético):\n\nEn una red de transporte urbano, el polvo suspendido en los andenes puede proceder tanto de la calle como del desgaste de los equipos. Un grupo de investigadores decidió estudiar si sustituir el barrido en seco por la limpieza húmeda modificaría la concentración de partículas. Seleccionó doce estaciones con afluencia semejante: seis continuaron con el método habitual y seis adoptaron el nuevo procedimiento. Durante ocho semanas se registraron las concentraciones de partículas y el número de pasajeros en distintos momentos del día. Las estaciones que emplearon limpieza húmeda mostraron una reducción promedio del 14 % respecto de sus mediciones iniciales, mientras que las demás apenas cambiaron. Sin embargo, la frecuencia de apertura de puertas y las condiciones de ventilación no fueron idénticas en todos los lugares. Tampoco se recogieron datos clínicos de los pasajeros, de modo que no es posible afirmar que su salud haya mejorado. Los investigadores sugieren continuar evaluando el procedimiento con un diseño que controle mejor las diferencias entre estaciones. Por ahora, la limpieza húmeda puede considerarse un complemento de la ventilación y del mantenimiento, no un sustituto de estas medidas.\n\n¿Qué diseño adicional ayudaría a separar el efecto de la limpieza del de cada estación?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Aumentar únicamente el número de usuarios de una estación",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Alternar ambos métodos en cada estación en periodos comparables",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Preguntar a los operadores cuál método prefieren",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Un diseño cruzado reduce la influencia de diferencias propias de cada estación.",
+      "observaciones": "Subárea: Ámbito de estudio | Tema: Evaluación de la forma y el contenido | Dificultad orientativa: Alta"
+    },
+    {
+      "id": 54,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente texto de divulgación (caso hipotético):\n\nEn una red de transporte urbano, el polvo suspendido en los andenes puede proceder tanto de la calle como del desgaste de los equipos. Un grupo de investigadores decidió estudiar si sustituir el barrido en seco por la limpieza húmeda modificaría la concentración de partículas. Seleccionó doce estaciones con afluencia semejante: seis continuaron con el método habitual y seis adoptaron el nuevo procedimiento. Durante ocho semanas se registraron las concentraciones de partículas y el número de pasajeros en distintos momentos del día. Las estaciones que emplearon limpieza húmeda mostraron una reducción promedio del 14 % respecto de sus mediciones iniciales, mientras que las demás apenas cambiaron. Sin embargo, la frecuencia de apertura de puertas y las condiciones de ventilación no fueron idénticas en todos los lugares. Tampoco se recogieron datos clínicos de los pasajeros, de modo que no es posible afirmar que su salud haya mejorado. Los investigadores sugieren continuar evaluando el procedimiento con un diseño que controle mejor las diferencias entre estaciones. Por ahora, la limpieza húmeda puede considerarse un complemento de la ventilación y del mantenimiento, no un sustituto de estas medidas.\n\n¿Qué función cumple la última oración?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Presentar una nueva medición",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Delimitar el alcance práctico de los resultados",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Negar la existencia de partículas",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La oración recomienda interpretar el hallazgo como complemento y no sustituto de otras medidas.",
+      "observaciones": "Subárea: Ámbito de estudio | Tema: Evaluación de la forma y el contenido | Dificultad orientativa: Media"
+    },
+    {
+      "id": 55,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente fragmento de un ensayo educativo (caso hipotético):\n\nCorregir un escrito no equivale necesariamente a enseñar a escribir. En un curso de bachillerato, dos grupos redactaron textos argumentativos al inicio y al final de un semestre. El grupo de intervención recibió comentarios escritos sobre sus borradores, mientras que el grupo de comparación recibió únicamente una calificación. En ambos se observaron avances, aunque el primero mejoró más en la organización de argumentos. Algunos participantes explicaron que no disponían de tiempo fuera de clase para revisar sus textos, ya que trabajaban o cuidaban a familiares. Además, el docente del primer grupo permitió más oportunidades de reescritura, circunstancia que dificulta atribuir la diferencia solamente a los comentarios. La retroalimentación tiene un valor pedagógico cuando el estudiante entiende lo que debe cambiar y dispone de condiciones para hacerlo. De lo contrario, se corre el riesgo de convertir el comentario en una tarea pendiente. Reservar tiempo en clase para revisar borradores permitiría que las recomendaciones no dependieran exclusivamente de las horas libres de cada estudiante. No se trata de abandonar la evaluación, sino de incorporarla a un proceso de aprendizaje que permita actuar sobre los errores.\n\n¿Qué grupo recibió comentarios escritos sobre sus borradores?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El grupo de comparación",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Los profesores únicamente",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El grupo de intervención",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El texto describe la intervención como revisión comentada de borradores.",
+      "observaciones": "Subárea: Ámbito de estudio | Tema: Identificación de información | Dificultad orientativa: Media"
+    },
+    {
+      "id": 56,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente fragmento de un ensayo educativo (caso hipotético):\n\nCorregir un escrito no equivale necesariamente a enseñar a escribir. En un curso de bachillerato, dos grupos redactaron textos argumentativos al inicio y al final de un semestre. El grupo de intervención recibió comentarios escritos sobre sus borradores, mientras que el grupo de comparación recibió únicamente una calificación. En ambos se observaron avances, aunque el primero mejoró más en la organización de argumentos. Algunos participantes explicaron que no disponían de tiempo fuera de clase para revisar sus textos, ya que trabajaban o cuidaban a familiares. Además, el docente del primer grupo permitió más oportunidades de reescritura, circunstancia que dificulta atribuir la diferencia solamente a los comentarios. La retroalimentación tiene un valor pedagógico cuando el estudiante entiende lo que debe cambiar y dispone de condiciones para hacerlo. De lo contrario, se corre el riesgo de convertir el comentario en una tarea pendiente. Reservar tiempo en clase para revisar borradores permitiría que las recomendaciones no dependieran exclusivamente de las horas libres de cada estudiante. No se trata de abandonar la evaluación, sino de incorporarla a un proceso de aprendizaje que permita actuar sobre los errores.\n\n¿Qué dificultad señalaron algunos participantes?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "No disponer de tiempo fuera de clase",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "No contar con diccionarios impresos",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Desconocer el idioma de las instrucciones",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La falta de tiempo fuera del aula se menciona explícitamente.",
+      "observaciones": "Subárea: Ámbito de estudio | Tema: Identificación de información | Dificultad orientativa: Media"
+    },
+    {
+      "id": 57,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente fragmento de un ensayo educativo (caso hipotético):\n\nCorregir un escrito no equivale necesariamente a enseñar a escribir. En un curso de bachillerato, dos grupos redactaron textos argumentativos al inicio y al final de un semestre. El grupo de intervención recibió comentarios escritos sobre sus borradores, mientras que el grupo de comparación recibió únicamente una calificación. En ambos se observaron avances, aunque el primero mejoró más en la organización de argumentos. Algunos participantes explicaron que no disponían de tiempo fuera de clase para revisar sus textos, ya que trabajaban o cuidaban a familiares. Además, el docente del primer grupo permitió más oportunidades de reescritura, circunstancia que dificulta atribuir la diferencia solamente a los comentarios. La retroalimentación tiene un valor pedagógico cuando el estudiante entiende lo que debe cambiar y dispone de condiciones para hacerlo. De lo contrario, se corre el riesgo de convertir el comentario en una tarea pendiente. Reservar tiempo en clase para revisar borradores permitiría que las recomendaciones no dependieran exclusivamente de las horas libres de cada estudiante. No se trata de abandonar la evaluación, sino de incorporarla a un proceso de aprendizaje que permita actuar sobre los errores.\n\n¿Cuál es la tesis del texto?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Los comentarios del profesor garantizan la misma mejora a todos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La escritura debe evaluarse solamente con exámenes",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La retroalimentación puede ser útil si se acompaña de condiciones para aplicarla",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La autora defiende la retroalimentación junto con oportunidades reales de revisión.",
+      "observaciones": "Subárea: Ámbito de estudio | Tema: Interpretación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 58,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente fragmento de un ensayo educativo (caso hipotético):\n\nCorregir un escrito no equivale necesariamente a enseñar a escribir. En un curso de bachillerato, dos grupos redactaron textos argumentativos al inicio y al final de un semestre. El grupo de intervención recibió comentarios escritos sobre sus borradores, mientras que el grupo de comparación recibió únicamente una calificación. En ambos se observaron avances, aunque el primero mejoró más en la organización de argumentos. Algunos participantes explicaron que no disponían de tiempo fuera de clase para revisar sus textos, ya que trabajaban o cuidaban a familiares. Además, el docente del primer grupo permitió más oportunidades de reescritura, circunstancia que dificulta atribuir la diferencia solamente a los comentarios. La retroalimentación tiene un valor pedagógico cuando el estudiante entiende lo que debe cambiar y dispone de condiciones para hacerlo. De lo contrario, se corre el riesgo de convertir el comentario en una tarea pendiente. Reservar tiempo en clase para revisar borradores permitiría que las recomendaciones no dependieran exclusivamente de las horas libres de cada estudiante. No se trata de abandonar la evaluación, sino de incorporarla a un proceso de aprendizaje que permita actuar sobre los errores.\n\n¿Qué significa «convertir el comentario en una tarea pendiente»?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Entregar textos antes de recibir instrucciones",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Eliminar la necesidad de escribir",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Recibir indicaciones sin tener oportunidad efectiva de revisar",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La expresión critica que la orientación no pueda convertirse en acciones concretas.",
+      "observaciones": "Subárea: Ámbito de estudio | Tema: Interpretación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 59,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente fragmento de un ensayo educativo (caso hipotético):\n\nCorregir un escrito no equivale necesariamente a enseñar a escribir. En un curso de bachillerato, dos grupos redactaron textos argumentativos al inicio y al final de un semestre. El grupo de intervención recibió comentarios escritos sobre sus borradores, mientras que el grupo de comparación recibió únicamente una calificación. En ambos se observaron avances, aunque el primero mejoró más en la organización de argumentos. Algunos participantes explicaron que no disponían de tiempo fuera de clase para revisar sus textos, ya que trabajaban o cuidaban a familiares. Además, el docente del primer grupo permitió más oportunidades de reescritura, circunstancia que dificulta atribuir la diferencia solamente a los comentarios. La retroalimentación tiene un valor pedagógico cuando el estudiante entiende lo que debe cambiar y dispone de condiciones para hacerlo. De lo contrario, se corre el riesgo de convertir el comentario en una tarea pendiente. Reservar tiempo en clase para revisar borradores permitiría que las recomendaciones no dependieran exclusivamente de las horas libres de cada estudiante. No se trata de abandonar la evaluación, sino de incorporarla a un proceso de aprendizaje que permita actuar sobre los errores.\n\n¿Qué dato permitiría valorar si la mejora se debe específicamente a los comentarios?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Número de ventanas de cada salón",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Resultados de un grupo con igual tiempo de revisión pero sin comentarios individualizados",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Opinión de los alumnos sobre el mobiliario",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Controlar el tiempo de revisión ayuda a aislar el efecto de los comentarios.",
+      "observaciones": "Subárea: Ámbito de estudio | Tema: Evaluación de la forma y el contenido | Dificultad orientativa: Alta"
+    },
+    {
+      "id": 60,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente fragmento de un ensayo educativo (caso hipotético):\n\nCorregir un escrito no equivale necesariamente a enseñar a escribir. En un curso de bachillerato, dos grupos redactaron textos argumentativos al inicio y al final de un semestre. El grupo de intervención recibió comentarios escritos sobre sus borradores, mientras que el grupo de comparación recibió únicamente una calificación. En ambos se observaron avances, aunque el primero mejoró más en la organización de argumentos. Algunos participantes explicaron que no disponían de tiempo fuera de clase para revisar sus textos, ya que trabajaban o cuidaban a familiares. Además, el docente del primer grupo permitió más oportunidades de reescritura, circunstancia que dificulta atribuir la diferencia solamente a los comentarios. La retroalimentación tiene un valor pedagógico cuando el estudiante entiende lo que debe cambiar y dispone de condiciones para hacerlo. De lo contrario, se corre el riesgo de convertir el comentario en una tarea pendiente. Reservar tiempo en clase para revisar borradores permitiría que las recomendaciones no dependieran exclusivamente de las horas libres de cada estudiante. No se trata de abandonar la evaluación, sino de incorporarla a un proceso de aprendizaje que permita actuar sobre los errores.\n\n¿Por qué se incluye la propuesta de reservar tiempo en clase?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Para ofrecer una respuesta práctica a la limitación señalada",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Para demostrar que no se necesitan profesores",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Para cambiar el tema hacia la disciplina escolar",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La propuesta atiende la desigual disponibilidad de tiempo para revisar.",
+      "observaciones": "Subárea: Ámbito de estudio | Tema: Evaluación de la forma y el contenido | Dificultad orientativa: Media"
+    },
+    {
+      "id": 61,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente cuento original:\n\nEl reloj de la plaza llevaba meses detenido a las cinco y diez. Una mañana Elena encontró un aviso municipal: durante las obras de renovación sería retirado de la torre. Había pasado tantas veces bajo él que le parecía injusto que desapareciera sin despedida. Pidió permiso al encargado para entrar al pequeño cuarto donde se guardaban las herramientas del antiguo relojero. En un cajón encontró una libreta con nombres y horas, pero ninguna explicación. Pensó que eran registros de reparaciones hasta que su vecina reconoció uno de los nombres: era el de su hermano, que había esperado allí el autobús para emigrar. Otro vecino recordó que a las cinco y diez había conocido a su esposa. Elena empezó a recorrer las casas con la libreta; cada anotación recuperaba una historia. Cuando llegaron los trabajadores, les pidió que dejaran un espacio en la plaza para exponer copias de aquellas páginas. Ya no le preocupaba tanto conseguir una pieza para arreglar los engranajes. El día de la inauguración, el reloj descansaba todavía inmóvil sobre una base de madera. A su alrededor, los vecinos hablaban como si acabaran de darle cuerda.\n\n¿Qué iba a ocurrir con el reloj de la plaza?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Ser trasladado a la escuela",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Ser retirado durante las obras",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Ser vendido a un visitante",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El aviso municipal anunciaba su retiro temporal por las obras.",
+      "observaciones": "Subárea: Ámbito literario | Tema: Identificación de información | Dificultad orientativa: Media"
+    },
+    {
+      "id": 62,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente cuento original:\n\nEl reloj de la plaza llevaba meses detenido a las cinco y diez. Una mañana Elena encontró un aviso municipal: durante las obras de renovación sería retirado de la torre. Había pasado tantas veces bajo él que le parecía injusto que desapareciera sin despedida. Pidió permiso al encargado para entrar al pequeño cuarto donde se guardaban las herramientas del antiguo relojero. En un cajón encontró una libreta con nombres y horas, pero ninguna explicación. Pensó que eran registros de reparaciones hasta que su vecina reconoció uno de los nombres: era el de su hermano, que había esperado allí el autobús para emigrar. Otro vecino recordó que a las cinco y diez había conocido a su esposa. Elena empezó a recorrer las casas con la libreta; cada anotación recuperaba una historia. Cuando llegaron los trabajadores, les pidió que dejaran un espacio en la plaza para exponer copias de aquellas páginas. Ya no le preocupaba tanto conseguir una pieza para arreglar los engranajes. El día de la inauguración, el reloj descansaba todavía inmóvil sobre una base de madera. A su alrededor, los vecinos hablaban como si acabaran de darle cuerda.\n\n¿Qué encontró Elena dentro del cajón?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Un reloj de bolsillo",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Una llave de la torre",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Una libreta con nombres y horas",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La libreta aparece explícitamente al abrir el cajón.",
+      "observaciones": "Subárea: Ámbito literario | Tema: Identificación de información | Dificultad orientativa: Media"
+    },
+    {
+      "id": 63,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente cuento original:\n\nEl reloj de la plaza llevaba meses detenido a las cinco y diez. Una mañana Elena encontró un aviso municipal: durante las obras de renovación sería retirado de la torre. Había pasado tantas veces bajo él que le parecía injusto que desapareciera sin despedida. Pidió permiso al encargado para entrar al pequeño cuarto donde se guardaban las herramientas del antiguo relojero. En un cajón encontró una libreta con nombres y horas, pero ninguna explicación. Pensó que eran registros de reparaciones hasta que su vecina reconoció uno de los nombres: era el de su hermano, que había esperado allí el autobús para emigrar. Otro vecino recordó que a las cinco y diez había conocido a su esposa. Elena empezó a recorrer las casas con la libreta; cada anotación recuperaba una historia. Cuando llegaron los trabajadores, les pidió que dejaran un espacio en la plaza para exponer copias de aquellas páginas. Ya no le preocupaba tanto conseguir una pieza para arreglar los engranajes. El día de la inauguración, el reloj descansaba todavía inmóvil sobre una base de madera. A su alrededor, los vecinos hablaban como si acabaran de darle cuerda.\n\n¿Por qué Elena pide ayuda a los vecinos?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Porque necesita ocultar la libreta",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Porque desea cobrarles una deuda",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Porque entiende que ellos conservan parte de la historia del reloj",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Los relatos vecinales permiten recuperar el significado de las anotaciones.",
+      "observaciones": "Subárea: Ámbito literario | Tema: Interpretación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 64,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente cuento original:\n\nEl reloj de la plaza llevaba meses detenido a las cinco y diez. Una mañana Elena encontró un aviso municipal: durante las obras de renovación sería retirado de la torre. Había pasado tantas veces bajo él que le parecía injusto que desapareciera sin despedida. Pidió permiso al encargado para entrar al pequeño cuarto donde se guardaban las herramientas del antiguo relojero. En un cajón encontró una libreta con nombres y horas, pero ninguna explicación. Pensó que eran registros de reparaciones hasta que su vecina reconoció uno de los nombres: era el de su hermano, que había esperado allí el autobús para emigrar. Otro vecino recordó que a las cinco y diez había conocido a su esposa. Elena empezó a recorrer las casas con la libreta; cada anotación recuperaba una historia. Cuando llegaron los trabajadores, les pidió que dejaran un espacio en la plaza para exponer copias de aquellas páginas. Ya no le preocupaba tanto conseguir una pieza para arreglar los engranajes. El día de la inauguración, el reloj descansaba todavía inmóvil sobre una base de madera. A su alrededor, los vecinos hablaban como si acabaran de darle cuerda.\n\n¿Qué simboliza el reloj detenido?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La superioridad de las máquinas modernas",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Una memoria colectiva que corre riesgo de perderse",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La obligación de llegar temprano",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El reloj enlaza experiencias de distintas generaciones.",
+      "observaciones": "Subárea: Ámbito literario | Tema: Interpretación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 65,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente cuento original:\n\nEl reloj de la plaza llevaba meses detenido a las cinco y diez. Una mañana Elena encontró un aviso municipal: durante las obras de renovación sería retirado de la torre. Había pasado tantas veces bajo él que le parecía injusto que desapareciera sin despedida. Pidió permiso al encargado para entrar al pequeño cuarto donde se guardaban las herramientas del antiguo relojero. En un cajón encontró una libreta con nombres y horas, pero ninguna explicación. Pensó que eran registros de reparaciones hasta que su vecina reconoció uno de los nombres: era el de su hermano, que había esperado allí el autobús para emigrar. Otro vecino recordó que a las cinco y diez había conocido a su esposa. Elena empezó a recorrer las casas con la libreta; cada anotación recuperaba una historia. Cuando llegaron los trabajadores, les pidió que dejaran un espacio en la plaza para exponer copias de aquellas páginas. Ya no le preocupaba tanto conseguir una pieza para arreglar los engranajes. El día de la inauguración, el reloj descansaba todavía inmóvil sobre una base de madera. A su alrededor, los vecinos hablaban como si acabaran de darle cuerda.\n\n¿Qué cambio experimenta Elena?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Renuncia a participar en la comunidad",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Pasa de valorar el reloj como objeto a apreciar las historias que reúne",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Decide que las historias carecen de valor",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Al final privilegia la memoria compartida frente a la mera reparación.",
+      "observaciones": "Subárea: Ámbito literario | Tema: Evaluación de la forma y el contenido | Dificultad orientativa: Media"
+    },
+    {
+      "id": 66,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente cuento original:\n\nEl reloj de la plaza llevaba meses detenido a las cinco y diez. Una mañana Elena encontró un aviso municipal: durante las obras de renovación sería retirado de la torre. Había pasado tantas veces bajo él que le parecía injusto que desapareciera sin despedida. Pidió permiso al encargado para entrar al pequeño cuarto donde se guardaban las herramientas del antiguo relojero. En un cajón encontró una libreta con nombres y horas, pero ninguna explicación. Pensó que eran registros de reparaciones hasta que su vecina reconoció uno de los nombres: era el de su hermano, que había esperado allí el autobús para emigrar. Otro vecino recordó que a las cinco y diez había conocido a su esposa. Elena empezó a recorrer las casas con la libreta; cada anotación recuperaba una historia. Cuando llegaron los trabajadores, les pidió que dejaran un espacio en la plaza para exponer copias de aquellas páginas. Ya no le preocupaba tanto conseguir una pieza para arreglar los engranajes. El día de la inauguración, el reloj descansaba todavía inmóvil sobre una base de madera. A su alrededor, los vecinos hablaban como si acabaran de darle cuerda.\n\n¿Por qué es significativo que el reloj aún no funcione al final?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Porque confirma que los vecinos sabotearon la reparación",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Porque muestra que recuperar la memoria no depende de restaurar el mecanismo",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Porque demuestra que Elena olvidó la libreta",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El cierre contrapone el mecanismo inmóvil a la memoria activa de los vecinos.",
+      "observaciones": "Subárea: Ámbito literario | Tema: Evaluación de la forma y el contenido | Dificultad orientativa: Alta"
+    },
+    {
+      "id": 67,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente poema original:\n\nMi padre medía la lluvia con un vaso,\ny dibujaba rayas en la pared del patio.\nDecía que hasta el agua que se pierde\npuede dejar una señal entre las manos.\n\nLa tarde bostezó sobre los tejados\ncuando dejé la casa y cerré el portón.\nGuardé una piedra pequeña en el bolsillo,\nla misma que el invierno había pulido.\n\nEn las ciudades de ventanas extrañas\naprendí a distinguir otros silencios.\nLlevo un río que no cabe en los mapas,\nhecho de voces, de caminos y de inviernos.\n\nA veces saco la piedra y la sostengo;\nno busco regresar a aquella habitación.\nMi padre me dejó una forma de mirar el cielo,\nno el rumbo que debían seguir mis pasos.\n\n¿Qué objeto guarda la voz poética en el bolsillo?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Una carta",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Una brújula",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Una piedra",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El poema menciona la piedra guardada en el bolsillo.",
+      "observaciones": "Subárea: Ámbito literario | Tema: Identificación de información | Dificultad orientativa: Media"
+    },
+    {
+      "id": 68,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente poema original:\n\nMi padre medía la lluvia con un vaso,\ny dibujaba rayas en la pared del patio.\nDecía que hasta el agua que se pierde\npuede dejar una señal entre las manos.\n\nLa tarde bostezó sobre los tejados\ncuando dejé la casa y cerré el portón.\nGuardé una piedra pequeña en el bolsillo,\nla misma que el invierno había pulido.\n\nEn las ciudades de ventanas extrañas\naprendí a distinguir otros silencios.\nLlevo un río que no cabe en los mapas,\nhecho de voces, de caminos y de inviernos.\n\nA veces saco la piedra y la sostengo;\nno busco regresar a aquella habitación.\nMi padre me dejó una forma de mirar el cielo,\nno el rumbo que debían seguir mis pasos.\n\n¿Qué actividad realizaba el padre?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Cortaba ramas del jardín",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Pintaba los barcos",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Medía la lluvia con un vaso",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La primera estrofa describe esa costumbre del padre.",
+      "observaciones": "Subárea: Ámbito literario | Tema: Identificación de información | Dificultad orientativa: Media"
+    },
+    {
+      "id": 69,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente poema original:\n\nMi padre medía la lluvia con un vaso,\ny dibujaba rayas en la pared del patio.\nDecía que hasta el agua que se pierde\npuede dejar una señal entre las manos.\n\nLa tarde bostezó sobre los tejados\ncuando dejé la casa y cerré el portón.\nGuardé una piedra pequeña en el bolsillo,\nla misma que el invierno había pulido.\n\nEn las ciudades de ventanas extrañas\naprendí a distinguir otros silencios.\nLlevo un río que no cabe en los mapas,\nhecho de voces, de caminos y de inviernos.\n\nA veces saco la piedra y la sostengo;\nno busco regresar a aquella habitación.\nMi padre me dejó una forma de mirar el cielo,\nno el rumbo que debían seguir mis pasos.\n\n¿Qué sugiere «llevo un río que no cabe en los mapas»?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Que conserva recuerdos y experiencias difíciles de representar",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que desconoce la ubicación de un río",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que transporta agua literalmente",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El río funciona como metáfora de una historia personal.",
+      "observaciones": "Subárea: Ámbito literario | Tema: Interpretación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 70,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente poema original:\n\nMi padre medía la lluvia con un vaso,\ny dibujaba rayas en la pared del patio.\nDecía que hasta el agua que se pierde\npuede dejar una señal entre las manos.\n\nLa tarde bostezó sobre los tejados\ncuando dejé la casa y cerré el portón.\nGuardé una piedra pequeña en el bolsillo,\nla misma que el invierno había pulido.\n\nEn las ciudades de ventanas extrañas\naprendí a distinguir otros silencios.\nLlevo un río que no cabe en los mapas,\nhecho de voces, de caminos y de inviernos.\n\nA veces saco la piedra y la sostengo;\nno busco regresar a aquella habitación.\nMi padre me dejó una forma de mirar el cielo,\nno el rumbo que debían seguir mis pasos.\n\n¿Qué recurso aparece en «la tarde bostezó sobre los tejados»?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Hipérbole numérica",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Enumeración",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Personificación",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Se atribuye a la tarde una acción humana.",
+      "observaciones": "Subárea: Ámbito literario | Tema: Evaluación de la forma y el contenido | Dificultad orientativa: Media"
+    },
+    {
+      "id": 71,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente poema original:\n\nMi padre medía la lluvia con un vaso,\ny dibujaba rayas en la pared del patio.\nDecía que hasta el agua que se pierde\npuede dejar una señal entre las manos.\n\nLa tarde bostezó sobre los tejados\ncuando dejé la casa y cerré el portón.\nGuardé una piedra pequeña en el bolsillo,\nla misma que el invierno había pulido.\n\nEn las ciudades de ventanas extrañas\naprendí a distinguir otros silencios.\nLlevo un río que no cabe en los mapas,\nhecho de voces, de caminos y de inviernos.\n\nA veces saco la piedra y la sostengo;\nno busco regresar a aquella habitación.\nMi padre me dejó una forma de mirar el cielo,\nno el rumbo que debían seguir mis pasos.\n\n¿Qué relación existe entre las acciones del padre y las de la voz poética?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Ambos intentan comprender lo vivido mediante objetos sencillos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Ambos rechazan todo contacto con la naturaleza",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Ambos buscan olvidar su pasado",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El vaso y la piedra representan formas personales de conservar experiencias.",
+      "observaciones": "Subárea: Ámbito literario | Tema: Interpretación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 72,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee el siguiente poema original:\n\nMi padre medía la lluvia con un vaso,\ny dibujaba rayas en la pared del patio.\nDecía que hasta el agua que se pierde\npuede dejar una señal entre las manos.\n\nLa tarde bostezó sobre los tejados\ncuando dejé la casa y cerré el portón.\nGuardé una piedra pequeña en el bolsillo,\nla misma que el invierno había pulido.\n\nEn las ciudades de ventanas extrañas\naprendí a distinguir otros silencios.\nLlevo un río que no cabe en los mapas,\nhecho de voces, de caminos y de inviernos.\n\nA veces saco la piedra y la sostengo;\nno busco regresar a aquella habitación.\nMi padre me dejó una forma de mirar el cielo,\nno el rumbo que debían seguir mis pasos.\n\n¿Qué sentido tiene el último verso?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La herencia afectiva puede orientar sin imponer un destino",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Los recuerdos impiden cualquier viaje",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La voz debe reproducir exactamente la vida del padre",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El poema distingue entre recibir una orientación y elegir el propio camino.",
+      "observaciones": "Subárea: Ámbito literario | Tema: Evaluación de la forma y el contenido | Dificultad orientativa: Alta"
+    },
+    {
+      "id": 73,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee la siguiente noticia ficticia:\n\nEl municipio abrirá el 8 de abril un servicio de préstamo de herramientas en dos centros comunitarios. La Dirección de Participación Ciudadana informó que la primera fase contará con 120 herramientas, entre ellas taladros, llaves y equipos de jardinería. Los usuarios podrán solicitar un préstamo de hasta tres días presentando identificación y comprobante de domicilio. Según el registro de solicitudes de la oficina, 340 habitantes manifestaron interés durante las reuniones preparatorias. El programa comenzará en dos colonias y durante sus primeros tres meses se registrarán la demanda, los retrasos y el estado de los equipos. Con esos datos se decidirá si conviene extenderlo a otros barrios. La oficina publicará un informe al concluir la fase piloto.\n\n¿En qué fecha comenzará el préstamo de herramientas?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El 8 de mayo",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El 15 de abril",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El 8 de abril",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La noticia fija el inicio del servicio el 8 de abril.",
+      "observaciones": "Subárea: Ámbito de participación social | Tema: Identificación de información | Dificultad orientativa: Media"
+    },
+    {
+      "id": 74,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee la siguiente noticia ficticia:\n\nEl municipio abrirá el 8 de abril un servicio de préstamo de herramientas en dos centros comunitarios. La Dirección de Participación Ciudadana informó que la primera fase contará con 120 herramientas, entre ellas taladros, llaves y equipos de jardinería. Los usuarios podrán solicitar un préstamo de hasta tres días presentando identificación y comprobante de domicilio. Según el registro de solicitudes de la oficina, 340 habitantes manifestaron interés durante las reuniones preparatorias. El programa comenzará en dos colonias y durante sus primeros tres meses se registrarán la demanda, los retrasos y el estado de los equipos. Con esos datos se decidirá si conviene extenderlo a otros barrios. La oficina publicará un informe al concluir la fase piloto.\n\n¿Qué se puede inferir de la primera fase?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El préstamo sustituirá definitivamente las ferreterías",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Todos los barrios recibirán herramientas de inmediato",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Se probará el funcionamiento antes de ampliar el servicio",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La fase piloto permitirá evaluar demanda y mantenimiento antes de ampliar cobertura.",
+      "observaciones": "Subárea: Ámbito de participación social | Tema: Interpretación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 75,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee la siguiente noticia ficticia:\n\nEl municipio abrirá el 8 de abril un servicio de préstamo de herramientas en dos centros comunitarios. La Dirección de Participación Ciudadana informó que la primera fase contará con 120 herramientas, entre ellas taladros, llaves y equipos de jardinería. Los usuarios podrán solicitar un préstamo de hasta tres días presentando identificación y comprobante de domicilio. Según el registro de solicitudes de la oficina, 340 habitantes manifestaron interés durante las reuniones preparatorias. El programa comenzará en dos colonias y durante sus primeros tres meses se registrarán la demanda, los retrasos y el estado de los equipos. Con esos datos se decidirá si conviene extenderlo a otros barrios. La oficina publicará un informe al concluir la fase piloto.\n\n¿Qué elemento aporta verificabilidad a la noticia?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La identificación de la oficina responsable y los datos del registro",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La ausencia de fechas",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El uso de adjetivos elogiosos",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Los datos identificables permiten contrastar la información con una fuente responsable.",
+      "observaciones": "Subárea: Ámbito de participación social | Tema: Evaluación de la forma y el contenido | Dificultad orientativa: Media"
+    },
+    {
+      "id": 76,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee la siguiente convocatoria ficticia:\n\nTaller municipal de fotografía documental. Podrán participar residentes del municipio de 16 años en adelante. El registro estará abierto del 2 al 10 de mayo, de 10 a 16 horas, en la Casa de Cultura. Se requiere identificación y comprobante de domicilio; los menores deberán presentar además autorización firmada por su tutor. El taller es gratuito y se realizará los sábados de junio. No es necesario contar con cámara propia, pues habrá equipos para uso durante las sesiones. Se ofrecen 20 lugares. Si las solicitudes válidas superan ese número, se realizará un sorteo el 15 de mayo. La lista de seleccionados se publicará al día siguiente en el tablero de la Casa de Cultura. No se recibirán solicitudes fuera del periodo señalado.\n\n¿Qué debe presentar un menor de edad para inscribirse?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Una constancia de empleo",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Autorización firmada por su tutor",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Una licencia de conducir",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La convocatoria exige autorización del tutor a los menores.",
+      "observaciones": "Subárea: Ámbito de participación social | Tema: Identificación de información | Dificultad orientativa: Media"
+    },
+    {
+      "id": 77,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee la siguiente convocatoria ficticia:\n\nTaller municipal de fotografía documental. Podrán participar residentes del municipio de 16 años en adelante. El registro estará abierto del 2 al 10 de mayo, de 10 a 16 horas, en la Casa de Cultura. Se requiere identificación y comprobante de domicilio; los menores deberán presentar además autorización firmada por su tutor. El taller es gratuito y se realizará los sábados de junio. No es necesario contar con cámara propia, pues habrá equipos para uso durante las sesiones. Se ofrecen 20 lugares. Si las solicitudes válidas superan ese número, se realizará un sorteo el 15 de mayo. La lista de seleccionados se publicará al día siguiente en el tablero de la Casa de Cultura. No se recibirán solicitudes fuera del periodo señalado.\n\nUna joven de 17 años entrega su solicitud el 12 de mayo con autorización y comprobante. ¿Por qué no puede participar?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Le falta la autorización",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "No tiene la edad mínima",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La entrega queda fuera del plazo",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El registro termina el 10 de mayo y la edad mínima es 16.",
+      "observaciones": "Subárea: Ámbito de participación social | Tema: Interpretación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 78,
+      "materia": "Comprensión Lectora",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Lee la siguiente convocatoria ficticia:\n\nTaller municipal de fotografía documental. Podrán participar residentes del municipio de 16 años en adelante. El registro estará abierto del 2 al 10 de mayo, de 10 a 16 horas, en la Casa de Cultura. Se requiere identificación y comprobante de domicilio; los menores deberán presentar además autorización firmada por su tutor. El taller es gratuito y se realizará los sábados de junio. No es necesario contar con cámara propia, pues habrá equipos para uso durante las sesiones. Se ofrecen 20 lugares. Si las solicitudes válidas superan ese número, se realizará un sorteo el 15 de mayo. La lista de seleccionados se publicará al día siguiente en el tablero de la Casa de Cultura. No se recibirán solicitudes fuera del periodo señalado.\n\n¿Qué implica que los lugares se asignen mediante sorteo?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Se aceptará automáticamente a todos los solicitantes",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Se elige exclusivamente a los primeros inscritos",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Cumplir los requisitos permite participar, pero no asegura un lugar",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El sorteo decide entre quienes reúnen los requisitos cuando hay exceso de demanda.",
+      "observaciones": "Subárea: Ámbito de participación social | Tema: Evaluación de la forma y el contenido | Dificultad orientativa: Media"
+    },
+    {
+      "id": 79,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué fragmento corresponde a una reseña crítica de un documental sobre agua?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El agua es una sustancia formada por hidrógeno y oxígeno.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Mañana proyectaremos una película a las diez.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El documental explica el ciclo urbano del agua con ejemplos claros, aunque omite datos sobre pérdidas en la red.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Una reseña crítica combina descripción del contenido con una valoración fundamentada.",
+      "observaciones": "Subárea: Estudio | Tema: Comunicativa | Dificultad orientativa: Media"
+    },
+    {
+      "id": 80,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué tesis resulta adecuada para un ensayo argumentativo sobre bibliotecas escolares?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Las bibliotecas escolares deberían ofrecer horarios ampliados para favorecer el acceso a materiales de estudio.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Las bibliotecas tienen libros y mesas.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "En este texto escribiremos cosas de bibliotecas.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La tesis presenta una postura debatible que puede defenderse con argumentos.",
+      "observaciones": "Subárea: Estudio | Tema: Comunicativa | Dificultad orientativa: Media"
+    },
+    {
+      "id": 81,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué fragmento funciona como prólogo de una recopilación de cartas históricas?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Las cartas reunidas aquí permiten acercarse a la vida cotidiana del periodo; se han ordenado cronológicamente para facilitar su lectura.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Se vende una colección de sobres antiguos.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Solicito que entregue las cartas antes del viernes.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El prólogo introduce la obra y orienta al lector sobre su organización.",
+      "observaciones": "Subárea: Estudio | Tema: Comunicativa | Dificultad orientativa: Media"
+    },
+    {
+      "id": 82,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál enunciado es adecuado para informar un resultado de laboratorio?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La muestra presentó un aumento de masa de 2.1 g tras el tratamiento.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Nos salió algo que pesaba más, creo.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La muestra se puso bastante rara después de eso.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El registro académico exige precisión y evita expresiones coloquiales o imprecisas.",
+      "observaciones": "Subárea: Estudio | Tema: Comunicativa | Dificultad orientativa: Media"
+    },
+    {
+      "id": 83,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué oración desarrolla una explicación de por qué la vegetación reduce la erosión?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Hay plantas de distintos colores en los jardines.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Las raíces sujetan partículas del suelo y disminuyen su arrastre por el agua.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La erosión es un tema que se estudia en algunas escuelas.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La acción de las raíces explica causalmente la reducción de la erosión.",
+      "observaciones": "Subárea: Estudio | Tema: Comunicativa | Dificultad orientativa: Media"
+    },
+    {
+      "id": 84,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Selecciona la oración con concordancia adecuada.",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Las hipótesis alternativas fueron examinadas.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Las hipótesis alternativo fueron examinadas.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Las hipótesis alternativas fue examinada.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El sujeto femenino plural concuerda con el adjetivo, el verbo y el participio.",
+      "observaciones": "Subárea: Estudio | Tema: Gramatical y semántica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 85,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Completa: «Los resultados de la primera prueba y los de la segunda ___ diferencias importantes».",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "mostraron",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "mostraba",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "mostró",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El sujeto compuesto exige un verbo en plural.",
+      "observaciones": "Subárea: Estudio | Tema: Gramatical y semántica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 86,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Completa sin ambigüedad: «Se evaluaron dos métodos de conservación. ___ redujeron las pérdidas».",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Aquello",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Ambos métodos",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La evaluación",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Ambos métodos recupera inequívocamente el antecedente plural.",
+      "observaciones": "Subárea: Estudio | Tema: Gramatical y semántica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 87,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Completa: «La muestra fue pequeña; ___, no es prudente generalizar los resultados».",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "por consiguiente",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "en cambio",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "por ejemplo",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La segunda proposición expresa una consecuencia de la primera.",
+      "observaciones": "Subárea: Estudio | Tema: Gramatical y semántica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 88,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué enunciado identifica claramente quién recibió la beca?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Lucía le informó de su beca.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Lucía informó a Marta que ella había recibido la beca.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Lucía informó a Marta que Marta había recibido la beca.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Repetir el nombre de Marta evita la ambigüedad del pronombre y del posesivo.",
+      "observaciones": "Subárea: Estudio | Tema: Gramatical y semántica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 89,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Elige la oración correctamente acentuada.",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El analisis reveló una perdida considerable.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El análisis reveló una pérdida considerable.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El análisis revelo una pérdida considerable.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Análisis y pérdida son esdrújulas; reveló es aguda terminada en vocal.",
+      "observaciones": "Subárea: Estudio | Tema: Ortográfica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 90,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué oración delimita correctamente un inciso explicativo?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El instrumento calibrado ayer, registró la presión.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El instrumento, calibrado ayer, registró la presión.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El instrumento, calibrado ayer registró la presión.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El inciso explicativo debe quedar delimitado por dos comas.",
+      "observaciones": "Subárea: Estudio | Tema: Ortográfica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 91,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Selecciona la escritura correcta.",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El investigador exáminó la evidencia disponible.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El investigador examinó la evidencia disponible.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El investigador examinó la evidensia disponible.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Evidencia se escribe con c y examinó lleva tilde final.",
+      "observaciones": "Subárea: Estudio | Tema: Ortográfica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 92,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué enunciado usa correctamente los dos puntos?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Se consideraron tres variables: edad, ingreso y escolaridad.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Se consideraron: edad, ingreso y escolaridad.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Las tres variables: fueron consideradas.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Los dos puntos introducen una enumeración anunciada por un segmento completo.",
+      "observaciones": "Subárea: Estudio | Tema: Ortográfica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 93,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué pregunta está escrita correctamente?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Con qué frecuencia consulta usted artículos científicos?",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "¿Con qué frecuencia consulta usted artículos científicos?",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "¿Con que frecuencia consulta usted artículos científicos?",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La interrogación directa requiere signos de apertura y cierre y tilde en qué.",
+      "observaciones": "Subárea: Estudio | Tema: Ortográfica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 94,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué titular corresponde a una noticia informativa sobre un nuevo centro comunitario?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Abre un centro comunitario en la colonia Juárez",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Debemos construir centros mejores ahora mismo",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "¡El centro más maravilloso de toda la historia!",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Un titular informativo comunica el acontecimiento sin valoraciones ni exhortaciones.",
+      "observaciones": "Subárea: Participación social | Tema: Comunicativa | Dificultad orientativa: Media"
+    },
+    {
+      "id": 95,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué inicio es apropiado para una crónica de una carrera vecinal?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "A las siete, los primeros corredores se reunieron frente al kiosco; media hora después sonó el silbato de salida.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Correr es realizar movimientos rápidos con las piernas.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Se solicita llenar el formulario adjunto.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La crónica relata acontecimientos situados en una secuencia temporal.",
+      "observaciones": "Subárea: Participación social | Tema: Comunicativa | Dificultad orientativa: Media"
+    },
+    {
+      "id": 96,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué fragmento corresponde a un artículo de opinión sobre reciclaje?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Separar residuos debe acompañarse de rutas de recolección diferenciadas, pues de otro modo los materiales vuelven a mezclarse.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El contenedor tiene una capacidad de 60 litros.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El camión pasó a las ocho de la mañana.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Expresa una postura y ofrece una razón que la sustenta.",
+      "observaciones": "Subárea: Participación social | Tema: Comunicativa | Dificultad orientativa: Media"
+    },
+    {
+      "id": 97,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué mensaje solicita de manera formal la corrección de un documento?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Si no sabes mandar documentos, no es nuestro problema.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Le agradeceremos enviar una copia legible del comprobante para continuar con su trámite.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Manda bien el papel porque no se entiende.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La primera formulación es respetuosa, específica y adecuada al destinatario.",
+      "observaciones": "Subárea: Participación social | Tema: Comunicativa | Dificultad orientativa: Media"
+    },
+    {
+      "id": 98,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué aviso informa de manera suficiente una suspensión de servicio?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El servicio de agua se suspenderá el martes de 9 a 14 horas en la colonia Centro por mantenimiento.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Por ahí habrá problemas con el agua.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La suspensión será cuando se hagan trabajos.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Indica el servicio, lugar, periodo y motivo de la suspensión.",
+      "observaciones": "Subárea: Participación social | Tema: Comunicativa | Dificultad orientativa: Media"
+    },
+    {
+      "id": 99,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Elige la oración con concordancia correcta.",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Las oficinas regionales permanecerá abierta.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Las oficinas regional permanecerá abiertas.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Las oficinas regionales permanecerán abiertas.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Sujeto, verbo y atributo concuerdan en plural y género cuando corresponde.",
+      "observaciones": "Subárea: Participación social | Tema: Gramatical y semántica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 100,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Completa: «A partir del lunes, cada solicitante ___ recoger su credencial».",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "podremos",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "podrá",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "podrán",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Cada solicitante es un sujeto singular en tercera persona.",
+      "observaciones": "Subárea: Participación social | Tema: Gramatical y semántica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 101,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué redacción señala claramente quién debe firmar?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Se entrega el formato para que lo firme.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El tutor recibe al alumno y este debe firmar su formato, según él.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El tutor debe firmar el formato que entrega el alumno.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La oración identifica de manera explícita al tutor como responsable de firmar.",
+      "observaciones": "Subárea: Participación social | Tema: Gramatical y semántica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 102,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Completa: «La entrada principal estará cerrada; ___, se habilitará un acceso lateral».",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "por ejemplo",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "por ello",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "aun así no",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "El acceso alternativo es consecuencia del cierre.",
+      "observaciones": "Subárea: Participación social | Tema: Gramatical y semántica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 103,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué instrucción indica un orden claro?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Haga el trámite y esas cosas en algún momento.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Envíe la solicitud antes de registrarla, luego adjunte lo necesario.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Primero registre sus datos; después adjunte el comprobante y envíe la solicitud.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La secuencia temporal hace explícito el procedimiento.",
+      "observaciones": "Subárea: Participación social | Tema: Gramatical y semántica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 104,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Selecciona el comunicado correctamente acentuado.",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La inscripción continuara hasta el miércoles.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La inscripción continuará hasta el miércoles.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La inscripcion continuará hasta el miercoles.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Inscripción y continuará son agudas con tilde; miércoles es esdrújula.",
+      "observaciones": "Subárea: Participación social | Tema: Ortográfica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 105,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué oración contiene correctamente la coma del vocativo?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Vecinos, recuerden cerrar la puerta.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Vecinos recuerden cerrar, la puerta.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Vecinos recuerden, cerrar la puerta.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La coma separa el vocativo Vecinos del resto de la oración.",
+      "observaciones": "Subárea: Participación social | Tema: Ortográfica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 106,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Elige la escritura correcta para un aviso.",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Se prohíve arrojar basura en la via pública.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Se prohíbe arrojar basura en la vía pública.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Se prohibe arrojar vasura en la vía pública.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Prohíbe y vía llevan tilde por hiato; basura se escribe con b.",
+      "observaciones": "Subárea: Participación social | Tema: Ortográfica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 107,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Qué opción expresa correctamente una condición?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Si no presenta su identificación, no podrá ingresar.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Sino presenta su identificación, no podrá ingresar.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Sí no presenta su identificación, no podrá ingresar.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Si no se escribe separado cuando introduce una condición negativa; si condicional no lleva tilde.",
+      "observaciones": "Subárea: Participación social | Tema: Ortográfica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 108,
+      "materia": "Redacción Indirecta",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Elige la puntuación adecuada para una lista de requisitos.",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Traiga identificación comprobante, de domicilio y fotografía.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Traiga identificación, comprobante de domicilio y fotografía.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Traiga, identificación comprobante de domicilio y fotografía.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Las comas separan elementos de la enumeración, no el verbo de su complemento.",
+      "observaciones": "Subárea: Participación social | Tema: Ortográfica | Dificultad orientativa: Media"
+    },
+    {
+      "id": 109,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "En una maqueta a escala 1:200, una pared mide 8.5 cm. ¿Cuál es su longitud real?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "17 m",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "170 m",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "1.7 m",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "8.5×200=1700 cm, equivalentes a 17 m.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Conexiones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 110,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una recta pasa por (2,7) y (6,5). ¿Cuál es su pendiente?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "1/2",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "-2",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "-1/2",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La pendiente es (5-7)/(6-2)=-2/4=-1/2.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Conexiones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 111,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "El punto (3,-5) se refleja respecto del eje horizontal. ¿Cuál es su imagen?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "(-3,5)",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "(3,5)",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "(-3,-5)",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Reflejar respecto del eje x conserva x y cambia el signo de y.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Conexiones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 112,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un rectángulo de 9 m de largo y 12 m de ancho tiene una diagonal de longitud ...",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "√21 m",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "21 m",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "15 m",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Por Pitágoras, la diagonal es √(81+144)=15 m.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Conexiones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 113,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "En un grupo de 40 personas, 14 prefieren té, 18 café y 8 agua. ¿Qué porcentaje prefiere café?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "45 %",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "55 %",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "18 %",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "18/40×100=45 %.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Conexiones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 114,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Se elige al azar un entero del 1 al 12. ¿Qué probabilidad hay de obtener un múltiplo de 4?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "1/3",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "1/12",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "1/4",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Los resultados favorables son 4, 8 y 12; 3/12=1/4.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Conexiones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 115,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál es el resultado expresado en notación científica de 0.003 × 20000?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "6 × 10²",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "6 × 10⁻¹",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "6 × 10¹",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "0.003×20000=60=6×10¹.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Estimación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 116,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un artículo cuesta $750. Se aplica un descuento de 10 % y posteriormente otro de 20 %. ¿Cuál es el precio final?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "$600",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "$540",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "$525",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "750×0.9×0.8=540; los descuentos no se suman directamente.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Estimación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 117,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un jardín cuadrado tiene lado de 2.8 m. ¿Qué superficie ocupa?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "5.6 m²",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "11.2 m²",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "7.84 m²",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El área del cuadrado es lado al cuadrado: 2.8²=7.84.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Estimación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 118,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un menú permite escoger una de tres sopas y uno de cuatro platos principales. ¿Cuántas combinaciones distintas hay?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "12",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "7",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "24",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Por el principio multiplicativo, 3×4=12.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Estimación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 119,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una tienda vendió 198 artículos el lunes y 241 el martes. ¿Cuál fue el incremento porcentual aproximado?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "18 %",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "43 %",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "22 %",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "El incremento relativo es 43/198×100≈21.7 %.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Estimación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 120,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuántos litros representan 2.35 metros cúbicos?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "23.5",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "2350",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "235",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Un metro cúbico equivale a 1000 litros; 2.35×1000=2350.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Estimación | Dificultad orientativa: Media"
+    },
+    {
+      "id": 121,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Resuelve la desigualdad 7-2x > 15.",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "x < -4",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "x < 4",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "x > -4",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Al restar 7 resulta -2x>8; al dividir por -2 se invierte el signo.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Sentido numérico | Dificultad orientativa: Media"
+    },
+    {
+      "id": 122,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Simplifica 5(a-2)-3(a+1).",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "8a-13",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "2a-13",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "2a-7",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Distribuyendo se obtiene 5a-10-3a-3=2a-13.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Sentido numérico | Dificultad orientativa: Media"
+    },
+    {
+      "id": 123,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "En un triángulo rectángulo, los catetos miden 5 y 12. ¿Cuál es la tangente del ángulo opuesto al cateto de 5?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "12/5",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "5/13",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "5/12",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La tangente es el cociente entre cateto opuesto y adyacente.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Sentido numérico | Dificultad orientativa: Media"
+    },
+    {
+      "id": 124,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un triángulo tiene base de 14 cm y altura de 9 cm. ¿Cuál es su área?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "46 cm²",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "63 cm²",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "126 cm²",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Área=base×altura/2=14×9/2=63.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Sentido numérico | Dificultad orientativa: Media"
+    },
+    {
+      "id": 125,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Cinco mediciones tienen media 12. Cuatro son 8, 11, 13 y 15. ¿Cuál es la quinta?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "15",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "12",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "13",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La suma total es 60; las cuatro conocidas suman 47; falta 13.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Sentido numérico | Dificultad orientativa: Media"
+    },
+    {
+      "id": 126,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál es la varianza poblacional de los datos 1, 3, 5 y 7?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "4",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "√5",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "5",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La media es 4; las desviaciones cuadradas son 9,1,1,9. Su promedio es 5.",
+      "observaciones": "Subárea: Comprensión de lo matemático | Tema: Sentido numérico | Dificultad orientativa: Alta"
+    },
+    {
+      "id": 127,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "La ganancia de un puesto se modela con G(x)=-2x²+24x-40. ¿Para qué valor de x se maximiza?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "6",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "4",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "12",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "La parábola abre hacia abajo y el vértice tiene abscisa -24/(2×-2)=6.",
+      "observaciones": "Subárea: Matematización | Tema: Desarrollo de usos | Dificultad orientativa: Media"
+    },
+    {
+      "id": 128,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "¿Cuál es el eje de simetría de y=(x+4)²+1?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "y=1",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "x=4",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "x=-4",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La forma de vértice indica que su abscisa es -4.",
+      "observaciones": "Subárea: Matematización | Tema: Desarrollo de usos | Dificultad orientativa: Media"
+    },
+    {
+      "id": 129,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un cable de 17 m une la parte alta de un poste con un punto a 8 m de su base. ¿Qué altura tiene el poste?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "9 m",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "25 m",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "15 m",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Por Pitágoras, altura=√(289-64)=15 m.",
+      "observaciones": "Subárea: Matematización | Tema: Desarrollo de usos | Dificultad orientativa: Media"
+    },
+    {
+      "id": 130,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un registro de ventas muestra: lunes 18, martes 24, miércoles 30 y jueves 48. ¿Qué fracción corresponde al jueves?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "2/5",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "3/5",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "1/4",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El total es 120; 48/120=2/5.",
+      "observaciones": "Subárea: Matematización | Tema: Desarrollo de usos | Dificultad orientativa: Media"
+    },
+    {
+      "id": 131,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Los tiempos de atención son 4, 8, 10, 10, 12, 15 y 20 minutos. ¿Cuál es la mediana?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "10",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "12",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "11",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Hay siete datos ordenados; el cuarto es 10.",
+      "observaciones": "Subárea: Matematización | Tema: Desarrollo de usos | Dificultad orientativa: Media"
+    },
+    {
+      "id": 132,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Si P=3x²+2x-4 y Q=x²-5x+1, ¿cuánto vale 2P-Q?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "5x²-x-7",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "7x²-3x-7",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "5x²+9x-9",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "2P-Q=6x²+4x-8-x²+5x-1=5x²+9x-9.",
+      "observaciones": "Subárea: Matematización | Tema: Lenguaje matemático | Dificultad orientativa: Media"
+    },
+    {
+      "id": 133,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Si 3x+y=17 y x+y=9, ¿cuánto vale x?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "5",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "4",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "8",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "Restando las ecuaciones se obtiene 2x=8, por lo que x=4.",
+      "observaciones": "Subárea: Matematización | Tema: Lenguaje matemático | Dificultad orientativa: Media"
+    },
+    {
+      "id": 134,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Si a+b=13, b+c=11 y a+c=10, ¿cuánto vale b?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "7",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "6",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "8",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Al sumar las dos primeras y restar la tercera se obtiene 2b=14; b=7.",
+      "observaciones": "Subárea: Matematización | Tema: Lenguaje matemático | Dificultad orientativa: Alta"
+    },
+    {
+      "id": 135,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Un servicio cobra $120 de cuota inicial y $18 por cada hora. Si la cuenta fue $246, ¿cuántas horas se usó?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "7",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "6",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "14",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "18h=246-120=126; h=7.",
+      "observaciones": "Subárea: Matematización | Tema: Lenguaje matemático | Dificultad orientativa: Media"
+    },
+    {
+      "id": 136,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Una tabla lineal tiene pares (2,4), (4,10) y (6,16). ¿Cuál es el valor de y cuando x=9?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "27",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "22",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "25",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "La pendiente es 3 y la ordenada al origen -2, por lo que y=3(9)-2=25.",
+      "observaciones": "Subárea: Matematización | Tema: Resignificaciones | Dificultad orientativa: Media"
+    },
+    {
+      "id": 137,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Con los datos ordenados 3, 5, 7, 9, 12, 14, 18 y 22, calcula el rango intercuartílico usando las medianas de las mitades.",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "10",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "16",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "11",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "Q1=(5+7)/2=6 y Q3=(14+18)/2=16; el rango es 10.",
+      "observaciones": "Subárea: Matematización | Tema: Resignificaciones | Dificultad orientativa: Alta"
+    },
+    {
+      "id": 138,
+      "materia": "Pensamiento Matemático",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "Los pares (0,3), (1,6), (2,11), (3,18) siguen una relación cuadrática. ¿Qué expresión la representa?",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "y=2x²+x+3",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "y=3x+3",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "y=x²+2x+3",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "Al sustituir x=0,1,2,3 en x²+2x+3 se obtienen 3,6,11,18.",
+      "observaciones": "Subárea: Matematización | Tema: Resignificaciones | Dificultad orientativa: Alta"
+    }
+  ]
+}
