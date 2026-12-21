@@ -1,0 +1,3076 @@
+{
+  "nombre": "Simulador 1 - Química UNAM",
+  "nivel": "Universidad",
+  "institucion": "UNAM",
+  "version": "1.0",
+  "configuracion": {
+    "duracion_minutos": 105,
+    "contador_permitido": true,
+    "contador_activo_por_defecto": false,
+    "cerrar_automaticamente": true,
+    "permitir_revision": true,
+    "mostrar_resultados_por_materia": true
+  },
+  "preguntas": [
+    {
+      "id": 1,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál es el objeto principal de estudio de la química?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La distribución de los continentes.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La composición, propiedades y transformaciones de la materia.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La clasificación de los seres vivos.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "El movimiento de los planetas.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 2,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>Un alumno compara la rapidez de disolución del azúcar en agua a 20 °C y 60 °C.</em><br><br><strong>¿Qué variable modifica deliberadamente?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La temperatura del agua.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La rapidez de disolución.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La masa de azúcar.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "El tipo de azúcar.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 3,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál es una hipótesis que puede comprobarse mediante un experimento?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La química es la ciencia más interesante.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El hierro es el metal más bonito.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El hierro se oxida más rápido en presencia de humedad.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Todos deberían estudiar los metales.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 4,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Por qué es importante repetir un experimento bajo las mismas condiciones?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Para eliminar la necesidad de medir.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Para verificar si los resultados son reproducibles.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Para garantizar que la hipótesis sea verdadera.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Para cambiar las variables en cada ensayo.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 5,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál de los siguientes ejemplos corresponde a un cambio químico?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La oxidación de un clavo.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La fusión del hielo.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La evaporación del alcohol.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "La trituración de una roca.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 6,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>Un sólido tiene 48 g de masa y ocupa 16 cm³.</em><br><br><strong>¿Cuál es su densidad?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "768 g/cm³.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "0.33 g/cm³.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "3 g/cm³.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "32 g/cm³.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 7,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál es una propiedad intensiva de la materia?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La masa.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El volumen.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La cantidad de sustancia.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "La densidad.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 8,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>En un recipiente cerrado reaccionan 12 g de una sustancia y 8 g de otra, sin pérdidas.</em><br><br><strong>¿Cuál es la masa total final?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "12 g.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "96 g.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "20 g.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "4 g.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 9,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué sucede con las partículas de agua al pasar del estado líquido al gaseoso?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Aumentan su masa individual.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Se transforman en átomos de oxígeno únicamente.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Se separan más entre sí.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Pierden todos sus electrones.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 10,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué propiedad permite diferenciar dos líquidos puros que presentan masas iguales?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Su punto de ebullición.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Su masa total.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La cantidad de líquido expresada en gramos.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "El tamaño del recipiente.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 11,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál proceso corresponde a la sublimación?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El agua líquida se congela.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El hierro se derrite.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El vapor se convierte en gotas.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "El hielo seco pasa directamente a gas.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 12,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál evidencia sugiere la formación de una sustancia nueva al mezclar dos líquidos transparentes?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La disminución de la altura al usar un recipiente ancho.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El cambio de recipiente.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La aparición de un precipitado al mezclarlos.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "El incremento del volumen por sumar ambos líquidos.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 13,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál es un compuesto puro?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Bronce.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Dióxido de carbono.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Aire.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Agua de mar.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 14,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál método permite separar arena insoluble de agua?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Tamizado molecular de gases.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Destilación fraccionada.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Cristalización de la arena disuelta.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Filtración.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 15,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué técnica permite recuperar agua líquida a partir de una disolución de sal en agua?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Decantación.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Imantación.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Tamizado.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Destilación simple.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 16,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué caracteriza a una mezcla homogénea?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Siempre se encuentra en estado gaseoso.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Solo puede contener un elemento.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Tiene composición uniforme a escala macroscópica.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Sus componentes reaccionan necesariamente.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 17,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué método aprovecha la diferencia de densidad entre aceite y agua, que son inmiscibles?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Imantación.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Sublimación.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Cristalización.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Decantación.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 18,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>Una muestra contiene limaduras de hierro y arena seca.</em><br><br><strong>¿Qué método es apropiado?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Evaporación.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Imantación.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Centrifugación de líquidos.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Destilación.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 19,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>Un átomo neutro tiene número atómico 17 y número de masa 35.</em><br><br><strong>¿Cuántos neutrones contiene?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "52.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "18.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "17.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "35.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 20,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué partículas determinan la identidad de un elemento?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Los fotones.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Los electrones de valencia exclusivamente.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Los protones.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Los neutrones.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 21,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>Un átomo de sodio neutro tiene 11 electrones.</em><br><br><strong>¿Cuántos tiene el ion Na⁺?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "10.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "12.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "23.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "11.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 22,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué modelo introdujo la idea de niveles de energía definidos para los electrones del átomo de hidrógeno?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Demócrito.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Dalton.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Thomson.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Bohr.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 23,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Dos isótopos de un mismo elemento tienen distinta cantidad de...</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "neutrones.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "protones.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "núcleos por átomo.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "electrones si ambos son neutros.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 24,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué reveló el experimento de dispersión de partículas alfa de Rutherford?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Que los electrones forman el núcleo.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que existe un núcleo pequeño con carga positiva.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que la carga positiva está uniformemente distribuida.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Que el átomo es una esfera maciza indivisible.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 25,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>Un átomo neutro tiene 8 protones y 8 neutrones.</em><br><br><strong>¿Cuál es su número de masa?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "16.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "64.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "8.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "0.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 26,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué partícula tiene carga eléctrica negativa?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Neutrón.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Protón.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Electrón.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Núcleo atómico.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 27,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué información aportan los números de grupo de los elementos representativos?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Indican siempre la masa atómica exacta.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Indican el número de neutrones de cada átomo.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Ayudan a identificar semejanzas en los electrones de valencia.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Determinan que todos tengan el mismo tamaño.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 28,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál de los siguientes es un no metal?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Azufre.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Calcio.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Sodio.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Aluminio.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 29,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>En general, al avanzar de izquierda a derecha en un mismo periodo,</em><br><br><strong>¿cómo cambia el radio atómico?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Disminuye.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Permanece idéntico.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Se duplica.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Aumenta continuamente.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 30,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál elemento es más electronegativo?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Potasio.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Flúor.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Sodio.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Litio.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 31,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué familia presenta típicamente un electrón de valencia?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Halógenos.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Metales alcalinos.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Metales alcalinotérreos.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Gases nobles.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 32,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál es un metaloide?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Silicio.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Magnesio.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Argón.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Cloro.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 33,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué propiedad generalmente aumenta al descender por un grupo de elementos representativos?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Radio atómico.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Electronegatividad.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Energía de ionización inicial.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Número de electrones de valencia.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 34,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál pareja pertenece al mismo grupo?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Carbono y nitrógeno.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Flúor y cloro.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Sodio y magnesio.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Oxígeno y neón.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 35,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál compuesto presenta predominantemente enlace iónico?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "CH₄.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "O₂.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "H₂.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "NaCl.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 36,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué ocurre en un enlace covalente?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Los átomos comparten pares de electrones.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Se intercambian protones entre núcleos.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Todos los átomos se convierten en cationes.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Se comparten neutrones exclusivamente.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 37,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Por qué una molécula de agua es polar?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Porque tiene carga neta positiva.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Porque sus enlaces son iónicos.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Por sus enlaces polares y geometría angular.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Porque su geometría es lineal y simétrica.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 38,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuántos electrones de valencia se representan en el símbolo de Lewis de un átomo de oxígeno neutro?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "2.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "16.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "8.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "6.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 39,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué modelo explica la conductividad eléctrica de los metales?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Protones libres que salen del núcleo.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Neutrones que circulan por el material.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Electrones deslocalizados que pueden desplazarse.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Moléculas aisladas sin interacción.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 40,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué interacción intermolecular contribuye especialmente al elevado punto de ebullición del agua?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Puentes de hidrógeno.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Enlaces iónicos entre moléculas de agua.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Atracción entre neutrones.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Enlaces metálicos.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 41,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué tipo de enlace hay entre los átomos de una molécula de Cl₂?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Metálico.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Covalente no polar.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Covalente polar entre átomos distintos.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Iónico.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 42,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Por qué el NaCl fundido conduce electricidad?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Se convierte en un metal puro.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Tiene iones móviles.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Tiene protones libres.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Sus iones permanecen inmóviles.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 43,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cómo se clasifica el compuesto Ca(OH)₂?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Hidróxido.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Óxido ácido.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Hidrácido.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Sal binaria.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 44,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál es la fórmula del óxido de aluminio, considerando Al³⁺ y O²⁻?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Al₂O₃.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Al₃O₂.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "AlO₂.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "AlO.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 45,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál es el nombre de Fe₂O₃ en nomenclatura Stock?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Óxido de hierro(II).",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Peróxido de hierro(II).",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Óxido de hierro(III).",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Hidróxido de hierro(III).",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 46,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál es la fórmula del ácido sulfúrico?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "H₂S.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "H₂SO₃.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Na₂SO₄.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "H₂SO₄.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 47,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cómo se clasifica el CO₂ en química inorgánica?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Hidróxido.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Sal.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Óxido básico.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Óxido ácido.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 48,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál es el nombre del compuesto Na₂CO₃?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Hidróxido de sodio.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Cloruro de sodio.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Sulfato de sodio.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Carbonato de sodio.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 49,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuáles son los coeficientes mínimos enteros, en orden, para balancear H₂ + O₂ → H₂O?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "2, 2, 1.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "2, 1, 2.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "1, 1, 1.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "1, 2, 1.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 50,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>En la reacción Zn + CuSO₄ → ZnSO₄ + Cu,</em><br><br><strong>¿qué elemento se oxida?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "O.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Cu.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Zn.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "S.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 51,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué productos se obtienen en la combustión completa del metano con suficiente oxígeno?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "CO y H₂.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "C y O₂.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "CO₂ y H₂O.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "CH₄ y N₂.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 52,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué indica una ecuación química balanceada?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Que se conserva el número de átomos de cada elemento.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Que siempre se libera energía.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Que siempre hay igual número total de moléculas en ambos lados.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Que todos los coeficientes son iguales.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 53,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál reacción representa una descomposición?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Zn + 2HCl → ZnCl₂ + H₂.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "CaCO₃ → CaO + CO₂.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "2H₂ + O₂ → 2H₂O.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "HCl + NaOH → NaCl + H₂O.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 54,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál es el número de oxidación del azufre en SO₂, si el oxígeno vale -2?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "+4.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "0.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "-4.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "+2.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 55,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué coeficiente falta en la ecuación 4Fe + __ O₂ → 2Fe₂O₃ para que esté balanceada?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "4.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "3.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "1.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "2.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 56,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué proceso implica una ganancia de electrones?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Reducción.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Disociación térmica sin transferencia electrónica.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Sublimación.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Oxidación.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 57,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál es la masa molar del CO₂? (C = 12, O = 16 g/mol).</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "44 g/mol.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "48 g/mol.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "28 g/mol.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "32 g/mol.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 58,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuántos moles de agua hay en 36 g de H₂O? (H = 1, O = 16 g/mol).</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "18 mol.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "648 mol.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "2 mol.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "1 mol.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 59,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuántas moléculas hay aproximadamente en 0.5 mol de O₂?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "0.5.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "1.20 × 10²⁴.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "6.02 × 10²³.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "3.01 × 10²³.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 60,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>Según N₂ + 3H₂ → 2NH₃,</em><br><br><strong>¿cuántos moles de NH₃ se forman con 6 mol de H₂ y exceso de N₂?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "3 mol.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "2 mol.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "6 mol.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "4 mol.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 61,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>En 2H₂ + O₂ → 2H₂O, se mezclan 4 mol de H₂ y 1 mol de O₂.</em><br><br><strong>¿Cuál es el reactivo limitante?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "H₂.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "H₂O.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Ninguno.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "O₂.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 62,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>Una reacción puede producir teóricamente 20 g, pero se obtienen 15 g.</em><br><br><strong>¿Cuál es el rendimiento porcentual?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "25%.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "133%.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "75%.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "5%.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 63,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>En una disolución de 5 g de azúcar y 95 g de agua,</em><br><br><strong>¿qué porcentaje en masa corresponde al azúcar?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "95%.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "5%.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "0.05%.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "10%.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 64,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>Se disuelven 0.5 mol de NaCl hasta completar 250 mL de disolución.</em><br><br><strong>¿Cuál es su molaridad?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "4 mol/L.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "0.5 mol/L.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "0.125 mol/L.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "2 mol/L.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 65,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Por qué el agua es un buen disolvente de muchas sales?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Tiene enlaces metálicos.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Su polaridad favorece la interacción con los iones.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Su molécula es apolar.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Siempre reacciona formando gases.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 66,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Por qué el hielo ordinario flota en agua líquida?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Contiene solamente oxígeno.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Tiene mayor masa molar.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Su densidad es menor que la del agua líquida.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Carece de fuerzas intermoleculares.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 67,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué contaminante del agua corresponde a una categoría biológica?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Petróleo.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Bacterias patógenas.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Sales de plomo.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Fragmentos de plástico.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 68,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>Se diluyen 100 mL de una disolución 2 mol/L hasta 400 mL.</em><br><br><strong>¿Cuál es la concentración final?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "8 mol/L.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "0.5 mol/L.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "0.25 mol/L.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "2 mol/L.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 69,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>Una disolución acuosa tiene pH = 3 a 25 °C.</em><br><br><strong>¿Cómo se clasifica?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "No puede determinarse.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Neutra.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Básica.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Ácida.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 70,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>En una disolución ideal diluida, si [H⁺] = 1 × 10⁻⁴ mol/L,</em><br><br><strong>¿cuál es el pH?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "4.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "10.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "0.0001.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "-4.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 71,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué sustancia actúa como base de Arrhenius en agua?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "HNO₃.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "NaOH.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "H₂SO₄.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "HCl.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 72,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué productos se obtienen en la neutralización completa entre HCl y NaOH?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "H₂ y Cl₂.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Na y O₂.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "NaCl y agua.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Na₂O y CO₂.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 73,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál afirmación distingue un ácido fuerte de uno débil en agua?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "El fuerte siempre está más concentrado.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Todos tienen el mismo pH a igual concentración.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "El débil nunca libera H⁺.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "El fuerte se ioniza prácticamente por completo; el débil, parcialmente.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 74,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál es el gas más abundante en el aire seco?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Dióxido de carbono.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Oxígeno.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Nitrógeno.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Argón.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 75,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué óxidos contribuyen a la formación de lluvia ácida al reaccionar y oxidarse en la atmósfera?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Óxido de calcio y óxido de sodio.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Óxidos de azufre y nitrógeno.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Óxido de magnesio y óxido de aluminio.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Cloruro de sodio y agua.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 76,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué proceso incorpora CO₂ atmosférico a moléculas orgánicas en las plantas?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Evaporación.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Respiración aerobia exclusivamente.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Fotosíntesis.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Combustión.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 77,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué ocurre habitualmente durante una inversión térmica urbana?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Aumenta automáticamente la cantidad de oxígeno.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Se dificulta la dispersión vertical de los contaminantes.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Se detienen todas las reacciones químicas.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Se elimina todo el ozono.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 78,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>Una reacción libera calor al entorno.</em><br><br><strong>¿Cómo se clasifica?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Isotópica.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Electrolítica necesariamente.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Exotérmica.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Endotérmica.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 79,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué efecto tiene un catalizador en una reacción reversible?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Aumenta únicamente la cantidad de productos en equilibrio.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Disminuye la energía de activación de las rutas directa e inversa.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Modifica la masa total del sistema.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Hace que la reacción deje de ser reversible.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 80,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>En el equilibrio N₂(g) + 3H₂(g) ⇌ 2NH₃(g),</em><br><br><strong>¿qué favorece aumentar la presión a temperatura constante mediante una disminución del volumen?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "La formación de N₂ y H₂.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Ningún cambio en la composición de equilibrio.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "La formación de NH₃.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "La desaparición de todos los gases.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "C",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 81,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>Si ΔH = -40 kJ para una reacción a presión constante,</em><br><br><strong>¿qué significa?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Se liberan 40 kJ por reacción según la ecuación escrita.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "La energía de activación es -40 kJ.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Se absorben 40 kJ.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "La reacción necesariamente es instantánea.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 82,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>Lee el caso y responde.</strong><br><br><em>A temperatura y presión constantes,</em><br><br><strong>¿qué signo de ΔG indica espontaneidad termodinámica para el proceso directo?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Cero únicamente.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El signo no importa.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Positivo.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Negativo.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 83,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué tipo de hidrocarburo es el eteno, CH₂=CH₂?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Alcano.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Alqueno.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Alquino.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Alcohol.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 84,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué grupo funcional caracteriza a los ácidos carboxílicos?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "–NH₂.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "–CHO.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "–OH sin carbonilo.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "–COOH.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 85,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál es la fórmula molecular del propano?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "C₃H₆.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "C₂H₆.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "C₃H₄.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "C₃H₈.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 86,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué característica presentan los isómeros estructurales?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Misma fórmula molecular y distinta conectividad entre átomos.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "El mismo número de átomos de carbono necesariamente con idénticas propiedades.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Distinta fórmula molecular e idéntica conectividad.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Distinto número de protones en cada átomo de carbono.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 87,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué grupo funcional presenta CH₃CH₂OH?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Alcohol.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Éster.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Amida.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Cetona.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 88,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué enlace une los aminoácidos en las proteínas?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Fosfodiéster.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Glucosídico.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Metálico.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Peptídico.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 89,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Qué función desempeñan principalmente muchas enzimas?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Catalizar reacciones bioquímicas.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "Aumentar la energía de activación.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Servir exclusivamente como reserva de grasa.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Transformarse necesariamente en producto en cada reacción.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "",
+      "observaciones": ""
+    },
+    {
+      "id": 90,
+      "materia": "Química",
+      "pregunta": {
+        "tipo": "texto",
+        "contenido": "<strong>¿Cuál biomolécula suele funcionar como reserva energética de largo plazo en animales?</strong>",
+        "imagen": null
+      },
+      "opciones": [
+        {
+          "inciso": "A",
+          "texto": "Celulosa.",
+          "imagen": null
+        },
+        {
+          "inciso": "B",
+          "texto": "ADN.",
+          "imagen": null
+        },
+        {
+          "inciso": "C",
+          "texto": "Hemoglobina.",
+          "imagen": null
+        },
+        {
+          "inciso": "D",
+          "texto": "Triglicéridos.",
+          "imagen": null
+        }
+      ],
+      "respuesta_correcta": "D",
+      "explicacion": "",
+      "observaciones": ""
+    }
+  ]
+}
